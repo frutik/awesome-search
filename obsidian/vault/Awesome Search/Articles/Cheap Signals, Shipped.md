@@ -70,3 +70,5 @@ The series is ongoing and has more posts than these. Here are seven I picked out
 ## Why read them together
 
 Read together, the posts form a working toolkit. You get query→category priors for filtering and guarding retrieval (#1, #4). You get two behaviour-based [[Ranking Signal Selection|ranking signals]]: clicks corrected for position (#2) and stock measured in days (#3). You get a stock policy based on decay instead of a hard cutoff (#5), a synonyms list that maintains itself (#6), and a weekly routine that catches what models miss (#7). None of it needs a GPU, and almost all of it can be explained to a merchandiser in a sentence. The posts are short and specific, and they have clearly been run in production.
+
+Seven more posts from October and November 2026, covering evaluation, guards against bad results, and recommendation built from logs, are in [[Cheap Signals, Shipped, Part 2]].

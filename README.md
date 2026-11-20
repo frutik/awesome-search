@@ -9,11 +9,11 @@ I've been building e-commerce search applications for 15+ years. Below is a list
 
 ## Latest Changes
 
+- [2026.47](https://frutik.github.io/awesome-search/History/2026.47)
 - [2026.46](https://frutik.github.io/awesome-search/History/2026.46)
 - [2026.44](https://frutik.github.io/awesome-search/History/2026.44)
 - [2026.43](https://frutik.github.io/awesome-search/History/2026.43)
 - [2026.42](https://frutik.github.io/awesome-search/History/2026.42)
-- [2026.41](https://frutik.github.io/awesome-search/History/2026.41)
 
 ---
 

@@ -17,6 +17,8 @@
 <h1>Awesome Search</h1>
 <p class="dateline">Nov 9 – Nov 15, 2026</p>
 
+<p>There was no email last week. Day-to-day work pulled me away, and I'm getting back on track. A heads-up about this issue: it leans heavily toward LLMs as relevance judges. That reflects my recent open-source work on the subject, so keep the bias in mind as you read.</p>
+
 <article>
   <h2>llm-search-eval</h2>
   <p>Gold labels run out when a new retriever surfaces products nobody judged, and a small metric gain over a few dozen queries can be chance. <a href="https://frutik.github.io/awesome-search/Tools/llm-search-eval">llm-search-eval</a>, an MIT-licensed Python tool first released in October 2026, fills unlabeled pairs with <a href="https://frutik.github.io/awesome-search/Concepts/LLM-as-Judge">LLM judges</a> while keeping gold labels authoritative, measures agreement within judge panels and against gold, and attaches a paired randomization test and bootstrap intervals to every system comparison, with a CI gate on top. <a href="https://frutik.github.io/awesome-search/Topics/Offline-Search-Evaluation-Tools">Offline Search Evaluation Tools</a> now covers it. Described from the project's own documentation; single author, no independent adoption yet.</p>
