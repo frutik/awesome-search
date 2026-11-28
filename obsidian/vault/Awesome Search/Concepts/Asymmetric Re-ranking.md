@@ -49,6 +49,7 @@ Not to be confused with [[Asymmetric Semantic Search]], which is about query/doc
 - [[BBQ]] — Elasticsearch's binary quantization with centroid centering and rescoring, a related recall-recovery approach
 - [[Vector Quantization]] — parent category
 - [[Asymmetric Semantic Search]] — a distinct, unrelated sense of "asymmetric" in search
+- [[Full-Precision Rescoring]] — the alternative that rescores against full document vectors, kept off-memory (e.g. on NVMe) so the cost stays low
 
 ## Articles
 

@@ -4,7 +4,7 @@ aliases: ["search economics", "search ROI", "cost of search"]
 tags: [topic, economics, strategy, search-team]
 related_concepts: ["[[Search Relevance]]", "[[Learning to Rank]]", "[[Search Quality]]"]
 related_topics: ["[[Managing a Search Team]]", "[[A-B Testing for Search]]"]
-articles: ["[[The Economics of Search]]"]
+articles: ["[[The Economics of Search]]", "[[Context as Infrastructure - Knowledge Compilation for Retrieval in Agentic Systems with Harnesses]]"]
 created: 2026-05-16
 ---
 
@@ -100,6 +100,7 @@ If payback > 12 months, the project needs a stronger case or scope reduction.
 - **Model distillation**: train a smaller model to mimic a larger one; 10× cheaper inference at 95% quality
 - **Embedding quantization**: INT8/BBQ reduces vector storage and lookup cost with minimal recall loss (see [[Elastic]] BBQ)
 - **Tiered freshness**: real-time indexing only for high-traffic documents; batch for long tail
+- **Compile once, read less (agentic RAG)**: claim–evidence pairs built at ingestion cut an agent's query tokens by 91% when the evidence suffices and add 1.9% when it doesn't, so compilation pays past a ~2% sufficiency rate in the long run, but a short query horizon or an expensive compiler raises that bar ([[Evidence Sufficiency]], [[Knowledge Compilation]])
 
 ---
 

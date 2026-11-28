@@ -45,6 +45,7 @@ Deployment options include regional and on-premise installations.
   $3.50 per 1,000 queries — the most expensive and the lowest-scoring of the hosted rerankers
   in that particular run, though comfortably above the unreranked [[BM25]] baseline of 0.404.
   Note that the run predates the current listwise `mxbai-rerank` generation.
+- [[Deal With It - On Better Schedules for Listwise Reranking]] — Mixedbread research paper (Benjamin Clavié, Herumb Shandilya, Hanna Lichtenberg, Aamir Shakir, with Makoto P. Kato of NII / University of Tsukuba) introducing [[DealRank]], a two-round listwise LLM reranking schedule; code at https://github.com/mixedbread-ai/dealrank
 
 ## Related Notes
 

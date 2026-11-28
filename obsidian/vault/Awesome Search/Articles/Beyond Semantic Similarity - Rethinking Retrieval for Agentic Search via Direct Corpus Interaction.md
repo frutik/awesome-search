@@ -71,3 +71,4 @@ The approach requires a strong coding-capable agent and works best when the corp
 - [[Agentic Search as an Agile Engineering Process]]
 - [[Superintelligent Retrieval Agent SIRA]]
 - [[Mutually Assured Distraction]]
+- [[Context as Infrastructure - Knowledge Compilation for Retrieval in Agentic Systems with Harnesses]]

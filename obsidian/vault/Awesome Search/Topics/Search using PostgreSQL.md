@@ -251,3 +251,4 @@ These steps are part of a realistic search pipeline but are **not SQL** — they
 - [[PostgreSQL]] · [[pgvector]] · [[ParadeDB]] · [[psql_bm25s]] · [[pg_textsearch]] — the tools
 - [[Hybrid Search]] · [[Reciprocal Rank Fusion]] · [[Full-Text Search]] · [[BM25]]
 - External steps: [[Reranking]] · [[Cross-Encoder]]
+- [[Text, Filters, and Now Vectors in One Postgres Index]] — [[ParadeDB]]'s native vectors: one index for text, filters and vectors; benchmarked against [[VectorChord]], pg_vectorsearch and [[turbopuffer Search DB|Turbopuffer]]

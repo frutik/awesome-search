@@ -76,3 +76,4 @@ Store vectors at 1-bit; compute query–document similarity with the query at hi
 - [[Asymmetric Re-ranking]] — Vespa's full-precision-query variant of asymmetric BQ scoring, with algebraic optimization
 - [[HNSW]] — primary index combined with BQ
 - [[Dense Vector Retrieval]] — where BQ is applied
+- [[Full-Precision Rescoring]] — the second pass that recovers BQ's ordering errors; [[ParadeDB]] stacks two 1-bit layers before it (see [[Text, Filters, and Now Vectors in One Postgres Index]])

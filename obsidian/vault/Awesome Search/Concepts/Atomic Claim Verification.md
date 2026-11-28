@@ -68,6 +68,7 @@ This is the generation-side counterpart to relevance evaluation. Retrieval metri
 - [[RAG]] — retrieval supplies the evidence, and RAG answers are a main target
 - [[Precision and Recall]] — FActScore is precision-only; F1@K adds recall
 - [[LLM Jury]] — splits the work across several judges rather than splitting the claim
+- [[Verified Evidence]] — the same atomic-claim idea moved to the index: claims stored with verbatim, validated source spans at ingestion
 
 ## Related Datasets
 
@@ -77,6 +78,7 @@ This is the generation-side counterpart to relevance evaluation. Retrieval metri
 
 - [[FActScore - Fine-grained Atomic Evaluation of Factual Precision]]
 - [[Long-form Factuality in Large Language Models]]
+- [[Context as Infrastructure - Knowledge Compilation for Retrieval in Agentic Systems with Harnesses]]
 
 ## People
 

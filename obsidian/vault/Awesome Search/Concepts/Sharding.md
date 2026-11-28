@@ -157,6 +157,9 @@ The write-side constraint interacts with the index structure too: [[HNSW]] accep
 inserts, while [[IVF]] fixes centroids at training time, so a resharding or large corpus shift means
 retraining. See Axis 4 of [[Vector Search Tradeoffs]].
 
+## Sharding a Vector Graph
+
+For [[HNSW]]-style graph indexes the cost profile flips relative to a text index. [[Big Graphs, Small Vectors - HNSW at a Billion|Hornet]] measured ten ~100M-vector graphs needing about six times the distance computations of one 1B-vector graph at the same recall@100, because each graph pays the base search cost of top-K × max-links. In its words, once you shard a graph "latency stays put and efficiency drops", whereas sharding a text index lowers latency and leaves efficiency unchanged. Hornet's mitigation across machines is a global merge before [[Full-Precision Rescoring]], so each machine rescores only its share of the overall best candidates.
 ## Related Notes
 
 - [[Multi-Tenancy in Search]] — tenant id as a shard key, and everything that follows from it
@@ -172,3 +175,4 @@ retraining. See Axis 4 of [[Vector Search Tradeoffs]].
 
 - [[How to Build a 256 TB Search Index]] — [[Nathan VanBenschoten]]; single-WAL multi-shard on object storage
 - [[Awesome Search/Articles/Optimizing Search at Uber Eats|Optimizing Search at Uber Eats]] — H3 geosharding, index layout, parallelized subqueries
+- [[Big Graphs, Small Vectors - HNSW at a Billion]] — [[Hornet]]; one large HNSW graph vs ten shards, measured in distance computations

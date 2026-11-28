@@ -54,6 +54,8 @@ Use a large language model ([[LLM as Judge]]) to score or listwise-rank candidat
 
 The cost of LLM reranking is largely a scheduling problem. [[BlitzRank]] reads each listwise answer as all its pairwise preferences and infers further pairs by transitivity. Averaged over 14 TREC DL/BEIR sets and two LLMs (GPT-4.1, Gemini-3-Flash), that brought it within 0.1 nDCG@10 of a pairwise LLM reranker at about one-eighth of the tokens ([[BlitzRank - Principled Zero-shot Ranking Agents with Tournament Graphs]]).
 
+Latency is a scheduling problem too, set by the chain of rounds rather than the token count. [[DealRank]] deals candidates round-robin by retriever rank into parallel hands, so no hand holds more of the top passages than it can advance, and finishes in two rounds for 100 candidates (three for 1,000). On Gemini 3 Flash it stayed within noise of the sliding window and BlitzRank on average while cutting median API latency to 3.4 s from 13.4 s and 4.0 s ([[Deal With It - On Better Schedules for Listwise Reranking]]).
+
 ### ColBERT Late Interaction
 [[ColBERT]] / [[Late Interaction]] sits between bi-encoder speed and cross-encoder quality — efficient enough for first-stage in some setups, but also used as a reranker.
 

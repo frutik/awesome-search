@@ -70,6 +70,7 @@ Beyond the paper: [[Qdrant]] adds length renormalization from [[RaBitQ]] (per-ve
 - [[TurboQuant in Qdrant]] — Qdrant 1.18 implementation, production extensions, full benchmarks
 - [[Qdrant 1.19 - Turbo4 Datatype and Memory Tiers]] — turbo4 as a storage datatype, without retained originals
 - [[Elasticsearch BBQ Optimized Scalar Quantization vs TurboQuant]] — Elastic's OSQ vs TurboQuant benchmarks
+- [[Big Graphs, Small Vectors - HNSW at a Billion]] — [[Hornet]] uses 2-bit TurboQuant for billion-vector HNSW because levels are fixed in advance, so each vector is encoded on arrival without training
 
 ## People
 - [[Mohamed Arbi Nsibi]] — turbo4 storage datatype writeup

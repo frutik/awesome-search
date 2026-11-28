@@ -23,3 +23,4 @@ created: 2026-06-12
 - [[pgvector]] — the standard alternative it benchmarks against
 - [[Search using PostgreSQL]] — architectural context
 - [[Dense Vector Retrieval]] · [[Binary Quantization]] · [[BM25]]
+- [[Text, Filters, and Now Vectors in One Postgres Index]] — benchmarked by [[ParadeDB]]: 0.12 QPS on a 0.01% text filter over 28M Hacker News rows, a 70× throughput drop under a 1% filter on Cohere 10M, and out of memory building MS MARCO with 8 GB unless the k-means sampling rate is lowered (vendor benchmark)

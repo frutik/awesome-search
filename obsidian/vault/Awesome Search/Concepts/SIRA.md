@@ -82,3 +82,4 @@ SIRA relates to the gap between user vocabulary and document vocabulary — a co
 - [[SRA - Superintelligent Retrieval Agent]] (raw article)
 - [[facebookresearchsira Superintelligent Retrieval Agent (SIRA)]] (raw article)
 - [[Superintelligent Retrieval Agent SIRA]] (processed article)
+- [[Context as Infrastructure - Knowledge Compilation for Retrieval in Agentic Systems with Harnesses]] — cites SIRA's index-side enrichment alongside its own [[Knowledge Compilation]]

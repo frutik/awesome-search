@@ -57,7 +57,9 @@ Compression quality tracks query-awareness, not compression ratio. Selective Con
 ## Related Concepts
 
 - [[RAG]] · [[Long-Context RAG]] · [[Reranking]] · [[Text Chunking]] · [[Clean Context]]
+- [[Knowledge Compilation]] — corpus-level, query-independent alternative: compression paid once at ingestion, keeping a pointer to the source span
 
 ## Articles
 
 - [[How to Cut RAG Costs by 80% Using Prompt Compression]] — [[Iulia Brezeanu]]
+- [[Context as Infrastructure - Knowledge Compilation for Retrieval in Agentic Systems with Harnesses]]

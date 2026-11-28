@@ -93,6 +93,7 @@ Macro-average over the 14 datasets, GPT-4.1 and Gemini-3-Flash:
 - [[Reasoning Reranking]]
 - [[Contextual AI]]
 - [[TREC Deep Learning Track]] · [[BEIR]]
+- [[Deal With It - On Better Schedules for Listwise Reranking]] — reproduces BlitzRank within 0.3 points at w=20 and shows dealt input cuts its certification calls from 59% to 14% of queries
 
 ## People
 

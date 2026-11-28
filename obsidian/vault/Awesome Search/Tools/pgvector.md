@@ -42,3 +42,4 @@ The semantic-retrieval leg of a PostgreSQL [[Hybrid Search]] stack; combined wit
 - [[Search using PostgreSQL]] · [[PostgreSQL]] · [[ParadeDB]]
 - [[HNSW]] · [[IVF]] · [[Dense Vector Retrieval]] · [[Binary Quantization]]
 - Compare: [[Qdrant Vector DB]] · [[Weaviate Vector DB]] · [[Milvus Vector DB]] · [[Pinecone Vector DB]]
+- [[Text, Filters, and Now Vectors in One Postgres Index]] — [[ParadeDB]]'s critique: pgvector applies filters after finding vector candidates, and its HNSW pushes users to size memory to the index

@@ -44,6 +44,7 @@ This mirrors the classic [[Learning to Rank]] axis (see [[Pointwise vs Pairwise 
 ## Related Concepts
 
 - [[BlitzRank]] — reuses RankGPT's listwise prompt as its oracle, replacing the sliding window with a tournament graph that reads each answer as all its pairwise preferences; ~42k vs ~54k tokens per query at similar nDCG@10 (averaged over 14 TREC DL/BEIR sets, GPT-4.1 and Gemini-3-Flash)
+- [[DealRank]] — keeps RankGPT's prompt but replaces the sliding window (9 sequential calls for 100 candidates) with two rounds over dealt hands; on Gemini 3 Flash, 57.6 vs 57.9 nDCG@10 at 3.4 s vs 13.4 s median API latency ([[Deal With It - On Better Schedules for Listwise Reranking]])
 
 ## Topics
 

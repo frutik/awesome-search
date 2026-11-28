@@ -66,6 +66,7 @@ Adapted from classic project management:
 - [[Search Problem Archetypes]] — agentic retrieval is a *consumption pattern* sitting on top of an archetype, not its own archetype; what changes is the evaluation contract
 
 - [[Adaptive Retrieval]] — the single up-front version of the "retrieve or not, and how much" decision agents make per step
+- [[Search Strategy Optimization]] · [[Evidence Sufficiency]] · [[Verified Evidence]] · [[Knowledge Compilation]]
 
 ## Articles
 
@@ -79,6 +80,7 @@ Adapted from classic project management:
 
 - [[SEARCH-R1 - Reinforcement Learning-Enhanced Multi-Turn Search and Reasoning for LLMs]] — RL-based multi-turn search framework; token-level loss masking; +26% on Qwen2.5-7B
 - [[From RAG to Search-R1 - Evolving Language Models from Knowledge Retrieval to Autonomous Reasoning]] — [[Lakshmi Devi Prakash]]; accessible RAG vs Search-R1 comparison
+- [[Context as Infrastructure - Knowledge Compilation for Retrieval in Agentic Systems with Harnesses]] — the search harness solves accuracy; the open problem is context, addressed by [[Knowledge Compilation]]
 
 ## People
 

@@ -253,3 +253,5 @@ work separates these as high-recall and low-recall settings.
 - [[Dense Retrieval at Vinted]] — HNSW on [[Vespa]] at billion scale in production
 - [[Exploring Hierarchical Navigable Small World]] — HNSW internals and PCA as preprocessing
 - [[Introducing Autofaiss - An Automatic K-Nearest-Neighbor Indexing Library At Scale]] — [[Criteo]]; FAISS index choice automated under memory and latency budgets
+- [[Big Graphs, Small Vectors - HNSW at a Billion]] — [[Hornet]]; one large in-memory HNSW graph vs shards, bytes per vector at 2/4/16 bits, rescoring from NVMe
+- [[Text, Filters, and Now Vectors in One Postgres Index]] — [[ParadeDB]]; filter bitset in a shared cluster index, bounded-memory build, the opposite bet on HNSW

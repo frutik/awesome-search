@@ -74,9 +74,11 @@ DCI is a natural extension of [[Agentic Search]] — rather than calling a fixed
 - [[RAG]] — DCI provides an alternative retrieval mechanism for RAG
 - [[Purpose-Built Agentic Search Models]] — the competing frontier bet: train a retrieval model rather than remove the retriever
 - [[Agentic Query Workload]] — why the fixed similarity interface is a bottleneck for agents
+- [[Search Strategy Optimization]] — the harness discipline that makes a grep-driven loop converge
 
 See the topic [[Frontier of Search 2026]] for how DCI fits the broader agentic-retrieval landscape.
 
 ## Articles
 
 - [[Beyond Semantic Similarity - Rethinking Retrieval for Agentic Search via Direct Corpus Interaction]]
+- [[Context as Infrastructure - Knowledge Compilation for Retrieval in Agentic Systems with Harnesses]] — InfiniFlow's BM25/grep harness reaches 85% on [[BrowseComp-Plus]] and 91% on [[FRAMES]], citing DCI among reports of lexical saturation; adding a dense leg lowered accuracy in their runs

@@ -67,7 +67,9 @@ Context Engineering
 - [[Query Understanding]] — understanding intent drives tool selection
 - [[Semantic Search]]
 - [[Hybrid Search]]
+- [[Knowledge Compilation]] · [[Evidence Sufficiency]]
 
 ## Articles
 
 - [[Agentic Search for Context Engineering]] — [[Leonie Monigatti]]; central treatment; workshop at AI Engineer Europe 2026
+- [[Context as Infrastructure - Knowledge Compilation for Retrieval in Agentic Systems with Harnesses]] — context compiled once at ingestion into provenance-bound artifacts, with a harness deciding what enters the window

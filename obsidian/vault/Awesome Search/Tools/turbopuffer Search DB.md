@@ -83,6 +83,7 @@ this trade is the right one.
 - [[Extreme Search Systems]] — the scale dimensions this addresses
 - [[Search Platforms]] — engine comparison
 - [[Vector Search Tradeoffs]] — the index-level trades underneath
+- [[Text, Filters, and Now Vectors in One Postgres Index]] — [[ParadeDB]] benchmarks against turbopuffer as the dedicated-engine bar, while stating the comparison is not apples-to-apples (different recall, unknown hardware, network latency)
 
 ## Sources
 

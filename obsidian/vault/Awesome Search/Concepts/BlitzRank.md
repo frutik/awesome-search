@@ -46,6 +46,7 @@ Averaged over 14 [[TREC Deep Learning Track|TREC DL]] and [[BEIR]] datasets and 
 - It assumes a **deterministic oracle**: each comparison is read once and trusted. One wrong LLM judgment can collapse a long chain of inferences into a tie. Handling noisy judges is left open.
 - It was published and benchmarked as a **reranker**. Using it to produce preference labels for offline [[Search Evaluation]] has been proposed by practitioners, but the paper does not test it.
 - Larger windows gave worse results (k=10 beat k=20), consistent with long listwise answers being less internally consistent.
+- Its released implementation splits the retriever's top 100 into **contiguous chunks**, so top passages crowd into the first chunk and the certification call fires on 59% of queries. [[Deal With It - On Better Schedules for Listwise Reranking|Mixedbread's DealRank paper]] reports that dealing candidates round-robin by retriever rank cuts that to 14% (0.46–0.57 fewer calls per query) with no significant nDCG@10 change on Gemini 3 Flash, and that BlitzRank's original implementation issues its calls one at a time; with first calls run concurrently it takes 2.6 rounds instead of 6.6. See [[DealRank]].
 
 ## Related Concepts
 
@@ -54,10 +55,12 @@ Averaged over 14 [[TREC Deep Learning Track|TREC DL]] and [[BEIR]] datasets and 
 - [[Listwise Relevance Evaluation]] — what each call actually asks
 - [[LLM as Judge]] — the oracle role the LLM plays
 - [[Reranking]] · [[NDCG]]
+- [[DealRank]] — two-round dealt schedule; matches BlitzRank's nDCG@10 on average across six LLMs with fewer rounds
 
 ## Related Articles
 
 - [[BlitzRank - Principled Zero-shot Ranking Agents with Tournament Graphs]]
+- [[Deal With It - On Better Schedules for Listwise Reranking]]
 
 ## Topics
 

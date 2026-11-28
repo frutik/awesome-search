@@ -36,6 +36,7 @@ Qdrant's TurboQuant implementation borrows RaBitQ's **length renormalization** a
 
 ## Articles
 - [[TurboQuant in Qdrant]] — explains how RaBitQ ideas are incorporated
+- [[Big Graphs, Small Vectors - HNSW at a Billion]] — [[Hornet]] credits RaBitQ's random rotation for spreading signal across dimensions before quantization: "RaBitQ made it possible, and TurboQuant made real time simple"
 
 ## A Special Case of ASH
 

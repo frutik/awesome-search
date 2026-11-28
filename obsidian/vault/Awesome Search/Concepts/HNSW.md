@@ -110,6 +110,11 @@ The hop-selection function is a seam, not a fixed part of the algorithm. Vanilla
 
 Both are only possible for engines that own their index — a recurring argument against treating search engines as black boxes.
 
+## Scaling a Single Graph vs Sharding
+
+[[Big Graphs, Small Vectors - HNSW at a Billion|Hornet's argument]]: a search costs about **top-K × max-links** distance computations on average (max-links is M; top-K is ef / efSearch), and at fixed top-K that grows much more slowly than the graph — if recall holds. [[Sharding]] throws the advantage away, because every query searches every shard and each graph pays the full base cost. On 1B 2-bit vectors (32 max-links, recall@100 ≈65% before rescoring), one graph at top-K 1,024 made ~25,000 distance computations per query; ten ~100M graphs at top-K ~600 made ~150,000. Segmented indexes pay the same per-segment cost.
+
+The price is memory: graph plus searched vectors must stay in RAM (≈150 bytes of graph per vector at 32 max-links), so Hornet keeps 2-bit vectors in memory (~400 GB per billion at 1,024 dims vs ~2.2 TB in bfloat16) and full vectors on NVMe for [[Full-Precision Rescoring]]. Whether recall holds from 100M to 1B was left open for a follow-up post. The opposing design — a disk-friendly cluster index — is in [[Text, Filters, and Now Vectors in One Postgres Index]].
 ## Related Concepts
 - [[Dense Vector Retrieval]] — HNSW is the dominant index used here
 - [[IVF]] — alternative cluster-based ANN index
@@ -132,6 +137,8 @@ Both are only possible for engines that own their index — a recurring argument
 - [[Choosing a Vector Database for ANN Search at Reddit]] — Reddit's benchmark of Milvus vs Qdrant at 340M vectors; HNSW M=16, efConstruction=100 was the primary tested index configuration
 - [[Exploring Vector Databases with Milvus]] — deep dive into HNSW and quantization-based indexing in Milvus; n_probe tradeoffs; filtering strategies A–E
 - [[Choosing Indexes for Similarity Search (Faiss in Python)]] — James Briggs video benchmarking HNSW vs Flat, LSH, and IVF on Sift1M
+- [[Big Graphs, Small Vectors - HNSW at a Billion]] — [[Hornet]]; one 1B-vector graph vs ten 100M shards (~25,000 vs ~150,000 distance computations per query at equal recall), 2-bit [[TurboQuant]] vectors in memory, [[Full-Precision Rescoring]] from NVMe
+- [[Text, Filters, and Now Vectors in One Postgres Index]] — [[ParadeDB]] rejects HNSW for a cluster index, arguing graph hops become random disk reads once the index outgrows memory
 
 ## Videos
 

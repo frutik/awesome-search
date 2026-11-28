@@ -35,6 +35,7 @@ Their work challenges the assumption that better retrieval always means better e
 - [[Mutually Assured Distraction]] — why better retrieval and better reasoning can make agentic systems less reliable
 - [[This Is What Agentic Retrieval Looks Like]] — GPT-5 query behavior: 24 calls/session, 10-term median, phrase quotes in 98% of sessions
 - [[The Scaling Dimensions of Keyword Search]] — [[Skip Everling]]; Block-Max WAND degrades on long agent queries; the serving-side case for a retrieval engine built for agents
+- [[Big Graphs, Small Vectors - HNSW at a Billion]] — why Hornet keeps one large [[HNSW]] graph per machine instead of sharding, with 2-bit [[TurboQuant]] vectors in memory and [[Full-Precision Rescoring]] from NVMe
 
 ## Concepts
 

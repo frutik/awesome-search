@@ -30,6 +30,8 @@ articles:
     to Autonomous Reasoning]]"
   - "[[Leveraging Commerce Data for Outcome-Based Relevancy in Agentic
     Recommendation Systems]]"
+  - "[[Context as Infrastructure - Knowledge Compilation for Retrieval in
+    Agentic Systems with Harnesses]]"
 companies:
   - Spotify
   - Elastic
@@ -119,6 +121,8 @@ For document-synthesis tasks, agentic RAG typically:
 4. **Synthesizes** a final answer
 
 **Clean Context** principle (from agentic search research): feeding an LLM a smaller set of highly relevant documents produces better answers than flooding it with loosely related context. This implies a reranking step (cross-encoder or LLM-as-judge) before synthesis is more valuable in agentic pipelines than in classic search.
+
+A counterpoint on where the remaining cost lies: [[Context as Infrastructure - Knowledge Compilation for Retrieval in Agentic Systems with Harnesses]] reports that a BM25-and-grep harness already reaches 91% on [[FRAMES]], so the open problem is the loop's context bill rather than recall. Its answer is to filter at ingestion instead of at query time: [[Verified Evidence]] (claims with verbatim spans) served under an [[Evidence Sufficiency]] gate cut query tokens by 38% on average, while summary trees, outlines, wikis and graphs gave no detectable accuracy gain. See [[Knowledge Compilation]] and [[Search Strategy Optimization]].
 
 ### Multi-Agent Search Architectures
 

@@ -87,6 +87,8 @@ Query vector
 ## Articles
 
 - [[Choosing Indexes for Similarity Search (Faiss in Python)]] — James Briggs video showing IVF's `nlist`/`nprobe` tuning and the edge problem on Sift1M
+- [[Text, Filters, and Now Vectors in One Postgres Index]] — [[ParadeDB]]'s cluster-based index: a centroid hierarchy (from Quake), two 1-bit quantized layers with boundary replication (from SPANN), filters applied during the scan, streaming k-means for bounded build memory; chosen over [[HNSW]] for sequential reads when the index exceeds memory
+- [[Big Graphs, Small Vectors - HNSW at a Billion]] — [[Hornet]]; IVF variants need a training step and failed its real-time requirement, but suit few-query workloads on cheap storage and per-tenant partitions
 
 ## Related Topics
 

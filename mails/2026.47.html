@@ -24,8 +24,9 @@
   <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/Articles/Cheap-Signals,-Shipped">Cheap Signals, Shipped</a> (points to part 2)</p>
 </article>
 
-<hr>
-<p>Best,<br>Andrew</p>
-
-</body>
-</html>
+<article>
+  <h2>Quepid updates</h2>
+  <p>Three pieces of work on how <a href="https://frutik.github.io/awesome-search/Tools/Quepid">Quepid</a> handles AI judges alongside human raters.</p>
+  <p><strong>Merged: judges can say how sure they are.</strong> Every rating can now carry a confidence score, whether it comes from an AI judge, the API or an imported book. Storing it is what weighted merging needs: when several judges rate the same result, a confident rating can count for more than a hesitant one. <a href="https://github.com/o19s/quepid/pull/1900">PR #1900</a></p>
+  <p><strong>In progress: checking an AI judge against a person.</strong> A new Judge Calibration tab has an AI judge rate a sample of results a human has already rated, then shows how often the two agree, where they part ways, and whether the AI is harsher or more lenient. It also shows whether the two would rank the same queries as easy or hard. A run can be stopped and picked up again later, and it tells you up front how many LLM calls it will make. <a href="https://github.com/o19s/quepid/pull/1827">PR #1827</a></p>
+  <p><strong>Proposed: choosing how ratings are combined.</strong> When several judges rate the same result, Quepid merges their ratings with one fixed rule, so a human's rating gets averaged with an AI judge's, and there are no options to change that. Teams that use AI for the bulk of the rating and people for spot checks need more control. The proposal lets each book set its own rule: optionally put some judges ahead of others, for example humans before AI, without deleting any ratings, then pick how the rest are combined (average, median, majority vote, a custom script and more), optionally weighted by confidence. <a href="https://github.com/o19s/quepid/issues/1839">Issue #1839</a></p>

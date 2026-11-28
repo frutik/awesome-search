@@ -87,6 +87,9 @@ Elasticsearch's kNN search applies the filter during candidate selection.
 | 1% of corpus | High (ANN degrades) | High (recall collapse) |
 | 0.1% of corpus | Critical | Critical |
 
+## Filter Bitset in a Shared Index (ParadeDB)
+
+[[Text, Filters, and Now Vectors in One Postgres Index|ParadeDB's approach]] puts vectors and filterable fields in one index. Filters are first evaluated into a bitset of matching document IDs; during the cluster scan each candidate's ID is checked against the bitset before its quantized vector is loaded or scored, so a failing candidate costs a bit lookup instead of a distance computation. The post contrasts this with [[pgvector]] and other Postgres extensions, which filter after finding vector candidates — under a 1% filter only about 1 in 100 scored vectors can reach the results. In its Cohere 10M benchmark, a 1% filter at a 95% recall target cut [[VectorChord]]'s throughput 70× and pg_vectorsearch's an estimated 92×. A vendor benchmark; the authors flag where recall targets were missed and QPS estimated.
 ## Related Concepts
 
 - [[Dense Vector Retrieval]] — base ANN search infrastructure
@@ -95,6 +98,7 @@ Elasticsearch's kNN search applies the filter during candidate selection.
 - [[Sparse Vector Retrieval]] — sparse indexes handle filters more naturally
 - [[ACORN-1]] — HNSW extension that uses multi-hop neighborhoods to maintain recall under aggressive filtering
 - [[Vector Search Tradeoffs]] — the umbrella hub; filtering difficulty is a cost of approximation, and dissolves under an exact scan
+- [[IVF]] — cluster-based indexes, where filters can be applied during the quantized cluster scan
 
 ## People
 
