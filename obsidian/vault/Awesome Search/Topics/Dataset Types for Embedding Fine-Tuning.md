@@ -1,9 +1,9 @@
 ---
-type: concept
+type: topic
 title: "Dataset Types for Embedding Fine-Tuning"
 aliases: ["embedding fine-tuning datasets", "fine-tuning dataset formats", "dataset types for fine-tuning", "training data formats for embeddings"]
 tags:
-  - concept
+  - topic
   - embeddings
   - fine-tuning
   - training-data

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2026, week 48 (Nov 23–29)</title>
+<style>
+  body { font-family: Georgia, serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #1a1a1a; }
+  h1 { font-size: 1.4rem; margin-bottom: 0; }
+  .dateline { color: #555; margin-top: 0.25rem; }
+  article { margin: 2rem 0; }
+  h2 { font-size: 1.15rem; }
+  a { color: #0b5fa5; }
+  hr { border: none; border-top: 1px solid #ddd; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<h1>Awesome Search</h1>
+<p class="dateline">Nov 23 – Nov 29, 2026</p>
+
+<article>
+  <h2>Dealing candidates for listwise LLM reranking</h2>
+  <p>When a listwise LLM reranker splits a long candidate list into parallel groups and advances a fixed quota from each, the split decides how many good passages get cut. <a href="https://frutik.github.io/awesome-search/Articles/Deal-With-It---On-Better-Schedules-for-Listwise-Reranking">Deal With It - On Better Schedules for Listwise Reranking</a> proves that dealing candidates round-robin by retriever rank cuts the fewest under a simple retriever model, while contiguous chunks cut more as the retriever improves. <a href="https://frutik.github.io/awesome-search/Concepts/DealRank">DealRank</a>, the two-round schedule built on it, scored 57.6 nDCG@10 on Gemini 3 Flash over <a href="https://frutik.github.io/awesome-search/Concepts/BM25">BM25</a> top 100, against 57.9 for the <a href="https://frutik.github.io/awesome-search/Concepts/RankGPT">RankGPT</a> sliding window at a quarter of the median latency; dealt input cut <a href="https://frutik.github.io/awesome-search/Concepts/BlitzRank">BlitzRank</a>'s repair calls from 59% to 14% of queries. A <a href="https://frutik.github.io/awesome-search/Companies/Mixedbread">Mixedbread</a> preprint; parity holds on average across six LLMs.</p>
+  <p><strong>Articles</strong>: <a href="https://frutik.github.io/awesome-search/Articles/Deal-With-It---On-Better-Schedules-for-Listwise-Reranking">Deal With It - On Better Schedules for Listwise Reranking</a></p>
+  <p><strong>Concepts</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/DealRank">DealRank</a> (two-round dealt reranking schedule)</p>
+  <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/BlitzRank">BlitzRank</a>, <a href="https://frutik.github.io/awesome-search/Concepts/RankGPT">RankGPT</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Reranking">Reranking</a>, <a href="https://frutik.github.io/awesome-search/Topics/Reasoning-Reranking">Reasoning Reranking</a>, <a href="https://frutik.github.io/awesome-search/Companies/Mixedbread">Mixedbread</a>, <a href="https://frutik.github.io/awesome-search/Articles/BlitzRank---Principled-Zero-shot-Ranking-Agents-with-Tournament-Graphs">BlitzRank - Principled Zero-shot Ranking Agents with Tournament Graphs</a></p>
+</article>
+<hr>
+
+<article>
+  <h2>Filter-aware vector search in one Postgres index</h2>
+  <p>Postgres vector extensions apply filters after finding candidates, so under a 1% filter about 99 of every 100 scored vectors are thrown away. <a href="https://frutik.github.io/awesome-search/Articles/Text,-Filters,-and-Now-Vectors-in-One-Postgres-Index">Text, Filters, and Now Vectors in One Postgres Index</a> describes <a href="https://frutik.github.io/awesome-search/Tools/ParadeDB">ParadeDB</a>'s fix: vectors share an index with text and filter fields, filters become a bitset checked before any vector is scored, and search runs over a cluster index with two 1-bit layers and <a href="https://frutik.github.io/awesome-search/Concepts/Full-Precision-Rescoring">Full-Precision Rescoring</a> instead of <a href="https://frutik.github.io/awesome-search/Concepts/HNSW">HNSW</a>. In the authors' Cohere 10M runs, a 1% filter at a 95% recall target cut <a href="https://frutik.github.io/awesome-search/Tools/VectorChord">VectorChord</a>'s throughput 70×; against <a href="https://frutik.github.io/awesome-search/Tools/turbopuffer-Search-DB">Turbopuffer</a> they report higher throughput but call the comparison not like-for-like. <a href="https://frutik.github.io/awesome-search/Concepts/Vector-Filtering">Vector Filtering</a> and <a href="https://frutik.github.io/awesome-search/Concepts/IVF">IVF</a> now cover the design. Vendor benchmark; mostly static data for now.</p>
+  <p><strong>Articles</strong>: <a href="https://frutik.github.io/awesome-search/Articles/Text,-Filters,-and-Now-Vectors-in-One-Postgres-Index">Text, Filters, and Now Vectors in One Postgres Index</a></p>
+  <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/Vector-Filtering">Vector Filtering</a>, <a href="https://frutik.github.io/awesome-search/Concepts/IVF">IVF</a>, <a href="https://frutik.github.io/awesome-search/Concepts/HNSW">HNSW</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Binary-Quantization">Binary Quantization</a>, <a href="https://frutik.github.io/awesome-search/Tools/ParadeDB">ParadeDB</a>, <a href="https://frutik.github.io/awesome-search/Tools/pgvector">pgvector</a>, <a href="https://frutik.github.io/awesome-search/Tools/VectorChord">VectorChord</a>, <a href="https://frutik.github.io/awesome-search/Tools/turbopuffer-Search-DB">turbopuffer Search DB</a>, <a href="https://frutik.github.io/awesome-search/Topics/Search-using-PostgreSQL">Search using PostgreSQL</a>, <a href="https://frutik.github.io/awesome-search/Topics/Vector-Search-Tradeoffs">Vector Search Tradeoffs</a></p>
+</article>
+<hr>
+
+<article>
+  <h2>HNSW at a billion vectors without sharding</h2>
+  <p>Sharding an HNSW index does not split the work: every query searches every graph, and each graph pays the full base cost of a search. <a href="https://frutik.github.io/awesome-search/Articles/Big-Graphs,-Small-Vectors---HNSW-at-a-Billion">Big Graphs, Small Vectors - HNSW at a Billion</a> puts numbers on it — on 1B 2-bit vectors at recall@100 near 65%, one graph made about 25,000 distance computations per query against roughly 150,000 for ten 100M shards. <a href="https://frutik.github.io/awesome-search/Companies/Hornet">Hornet</a> therefore keeps one graph per machine, shrinks vectors to 2 bits with <a href="https://frutik.github.io/awesome-search/Concepts/TurboQuant">TurboQuant</a>, and reads full vectors from NVMe only for <a href="https://frutik.github.io/awesome-search/Concepts/Full-Precision-Rescoring">Full-Precision Rescoring</a>. <a href="https://frutik.github.io/awesome-search/Concepts/HNSW">HNSW</a> and <a href="https://frutik.github.io/awesome-search/Concepts/Sharding">Sharding</a> now carry the argument. Part one of two: whether recall holds from 100M to 1B is left to the follow-up, and latency is not measured.</p>
+  <p><strong>Articles</strong>: <a href="https://frutik.github.io/awesome-search/Articles/Big-Graphs,-Small-Vectors---HNSW-at-a-Billion">Big Graphs, Small Vectors - HNSW at a Billion</a></p>
+  <p><strong>Concepts</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/Full-Precision-Rescoring">Full-Precision Rescoring</a> (quantized search, then exact rescore)</p>
+  <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/HNSW">HNSW</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Sharding">Sharding</a>, <a href="https://frutik.github.io/awesome-search/Concepts/TurboQuant">TurboQuant</a>, <a href="https://frutik.github.io/awesome-search/Concepts/RaBitQ">RaBitQ</a>, <a href="https://frutik.github.io/awesome-search/Concepts/IVF">IVF</a>, <a href="https://frutik.github.io/awesome-search/Companies/Hornet">Hornet</a>, <a href="https://frutik.github.io/awesome-search/Topics/Vector-Search-Tradeoffs">Vector Search Tradeoffs</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Asymmetric-Re-ranking">Asymmetric Re-ranking</a></p>
+</article>
+<hr>
+
+<article>
+  <h2>Knowledge compilation for agentic retrieval harnesses</h2>
+  <p>Once an agent drives its own search loop, accuracy stops being the hard part: in <a href="https://frutik.github.io/awesome-search/Companies/InfiniFlow">InfiniFlow</a>'s runs a harness with only <a href="https://frutik.github.io/awesome-search/Concepts/BM25">BM25</a> and grep reaches 91% on <a href="https://frutik.github.io/awesome-search/Datasets/FRAMES">FRAMES</a> and 85% on <a href="https://frutik.github.io/awesome-search/Datasets/BrowseComp-Plus">BrowseComp-Plus</a>. What remains is the context bill, and <a href="https://frutik.github.io/awesome-search/Articles/Context-as-Infrastructure---Knowledge-Compilation-for-Retrieval-in-Agentic-Systems-with-Harnesses">Context as Infrastructure</a> answers it with <a href="https://frutik.github.io/awesome-search/Concepts/Knowledge-Compilation">Knowledge Compilation</a> at ingestion. On 200 FRAMES questions, <a href="https://frutik.github.io/awesome-search/Concepts/Verified-Evidence">claim–evidence pairs</a> with verbatim source spans cut query tokens by 91% when an <a href="https://frutik.github.io/awesome-search/Concepts/Evidence-Sufficiency">Evidence Sufficiency</a> gate accepts them and add 1.9% when it doesn't, while summary trees, outlines, wikis and graphs gave no detectable accuracy gain. <a href="https://frutik.github.io/awesome-search/Concepts/Search-Strategy-Optimization">Search Strategy Optimization</a> covers the harness discipline behind it. A vendor preprint describing <a href="https://frutik.github.io/awesome-search/Tools/RAGFlow">RAGFlow</a>; single runs, no confidence intervals.</p>
+  <p><strong>Articles</strong>: <a href="https://frutik.github.io/awesome-search/Articles/Context-as-Infrastructure---Knowledge-Compilation-for-Retrieval-in-Agentic-Systems-with-Harnesses">Context as Infrastructure - Knowledge Compilation for Retrieval in Agentic Systems with Harnesses</a></p>
+  <p><strong>Concepts</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/Knowledge-Compilation">Knowledge Compilation</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Verified-Evidence">Verified Evidence</a> (claims stored with verbatim, validated spans), <a href="https://frutik.github.io/awesome-search/Concepts/Evidence-Sufficiency">Evidence Sufficiency</a> (gate and break-even economics), <a href="https://frutik.github.io/awesome-search/Concepts/Search-Strategy-Optimization">Search Strategy Optimization</a> (the search harness)</p>
+  <p><strong>Companies</strong>: <a href="https://frutik.github.io/awesome-search/Companies/InfiniFlow">InfiniFlow</a></p>
+  <p><strong>Tools</strong>: <a href="https://frutik.github.io/awesome-search/Tools/RAGFlow">RAGFlow</a></p>
+  <p><strong>Datasets</strong>: <a href="https://frutik.github.io/awesome-search/Datasets/FRAMES">FRAMES</a>, <a href="https://frutik.github.io/awesome-search/Datasets/BrowseComp-Plus">BrowseComp-Plus</a></p>
+  <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/Direct-Corpus-Interaction">Direct Corpus Interaction</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Agentic-Search">Agentic Search</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Context-Engineering">Context Engineering</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Atomic-Claim-Verification">Atomic Claim Verification</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Prompt-Compression">Prompt Compression</a>, <a href="https://frutik.github.io/awesome-search/Concepts/SIRA">SIRA</a>, <a href="https://frutik.github.io/awesome-search/Articles/Beyond-Semantic-Similarity---Rethinking-Retrieval-for-Agentic-Search-via-Direct-Corpus-Interaction">Beyond Semantic Similarity - Rethinking Retrieval for Agentic Search via Direct Corpus Interaction</a>, <a href="https://frutik.github.io/awesome-search/Topics/Conversational-and-Agentic-Search">Conversational and Agentic Search</a>, <a href="https://frutik.github.io/awesome-search/Topics/Economics-of-Search">Economics of Search</a></p>
+</article>
+
+<hr>
+<p>Best,<br>Andrew</p>
+
+</body>
+</html>
