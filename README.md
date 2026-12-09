@@ -14,6 +14,7 @@ I've been building e-commerce search applications for 15+ years. Below is a list
 - [2026.46](https://frutik.github.io/awesome-search/History/2026.46)
 - [2026.44](https://frutik.github.io/awesome-search/History/2026.44)
 - [2026.43](https://frutik.github.io/awesome-search/History/2026.43)
+- [SpecStream](https://specstream.ai/web-search-api): Live web search and page extraction API with cited answers, structured JSON output, and MCP support.
 
 ---
 
