@@ -155,6 +155,8 @@ LSR models are primarily evaluated on **BEIR** (Benchmarking IR) — 18 heteroge
 - [[SPLADE - Sparse Bi-Encoder BERT Model for First-Stage Ranking]]
 - [[Fine-Tuning Sparse Embeddings for E-Commerce Search]] — domain adaptation with full benchmarks
 
+- [[FlashRetrieve - Searching 100M+ Documents in 56 Microseconds]] — GPU serving for learned sparse indexes via [[FlashRetrieve]]
+
 ## Videos
 
 - [[Evgeniya Sukhodolskaya - Fine-Tuning Sparse Neural Retrievers for E-Commerce]] — [[MICES]] 2026

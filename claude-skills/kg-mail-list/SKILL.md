@@ -104,8 +104,10 @@ repeated month name, joined with an en dash and no surrounding spaces:
 Keep the week number zero-padded exactly as the filename has it (`week 07`,
 not `week 7`).
 
-The `<h1>` stays `Awesome Search` and the `.dateline` keeps the header's
-full range — only the `<title>` uses this compact form.
+The `<h1>` is `Awesome Search - <year>.<WW>` — the week file's own name,
+e.g. `Awesome Search - 2026.50` (zero-padded week, same as the filename).
+The `.dateline` keeps the header's full range — only the `<title>` uses
+the compact form.
 
 ## HTML structure
 
@@ -130,7 +132,7 @@ attachment/preview with no network access. Inline the (small) CSS.
 </style>
 </head>
 <body>
-<h1>Awesome Search</h1>
+<h1>Awesome Search - <year>.<WW></h1>
 <p class="dateline"><date range></p>
 
 <article>

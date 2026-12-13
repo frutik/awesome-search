@@ -59,3 +59,5 @@ Modern systems combine:
 - [[Personalization]]
 - [[GraphRAG]] — using an LLM-built knowledge graph as the retrieval index for generation
 - [[HippoRAG]] — Personalized PageRank over such a graph for multi-hop retrieval
+
+- [[Usage Intent]] — linking customer intents to product properties as a graph, mined from reviews in [[How Conversational AI Changes E-commerce Search (Series)]]

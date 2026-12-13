@@ -87,6 +87,8 @@ UBI is sponsored and led by **Eric Pugh** ([[OpenSource Connections]]), **Jeff Z
 - [[Query Sampling]] — UBI query logs as the sampling frame
 - [[Session-Based Evaluation]] — `session_id` / `page_id` make session-level analysis possible
 
+- [[Differential Privacy]] — [[Jeff Zemerick]]'s LDP-for-search project applies local differential privacy to UBI; [[Local Differential Privacy for Search]] argues analytics is where it fits best
+
 ## Related Tools
 
 - [[Search Relevance Workbench]] · [[OpenSearch]] · [[Quepid]] · [[Solr]] · [[Elasticsearch]] · [[Releval]]

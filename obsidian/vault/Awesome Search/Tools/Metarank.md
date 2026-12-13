@@ -44,6 +44,8 @@ Open-source, real-time **secondary re-ranker** and personalization service writt
 - [[Learn-to-Rank with OpenSearch and Metarank]] — external re-ranker on OpenSearch
 - [[Metarank - Personalized Ranking That Actually Reads Your Clicks]] — code-level repo review
 
+- [[Local Differential Privacy for Search]] — proposes feeding Metarank-style ranking features from privacy-preserving aggregates instead of individual interaction histories
+
 ## Related
 
 - [[Learning to Rank]] · [[LambdaMART]] · [[Reranking]] · [[Retrieval Pipeline]] · [[Personalization]] · [[Feature Store]] · [[Implicit Judgments]] · [[Interleaving]] · [[Kendall Rank Correlation]]

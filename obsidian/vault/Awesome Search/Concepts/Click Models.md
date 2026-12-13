@@ -64,3 +64,5 @@ The examination probabilities a click model estimates are also what a ranking me
 - [[Session-Based Evaluation]] — session-level framing of user behavior
 - [[Search Evaluation]] — click models enable implicit offline evaluation
 - [[Judgment Lists]] — click model outputs can substitute for manual judgments
+
+- [[Online Learning to Rank]] — click models simulate users in OLTR experiments, e.g. perfect / navigational / informational cascade models in [[Effective and Privacy-preserving Federated Online Learning to Rank]]

@@ -104,6 +104,8 @@ Tooling: [[Sentence Transformers]] v5 (`MLMTransformer` + `SpladePooling`, `Spla
 - [[Elastic Learned Sparse Encoder ELSER Retrieval Performance]] (ELSER as SPLADE variant)
 - [[Fine-Tuning Sparse Embeddings for E-Commerce Search]] — [[Thierry Damiba]]; domain fine-tuning with full benchmarks
 
+- [[FlashRetrieve - Searching 100M+ Documents in 56 Microseconds]] — exact SPLADE-v3 retrieval on a GPU with [[FlashRetrieve]]; index at about 859 bytes per document
+
 ## Videos
 
 - [[Evgeniya Sukhodolskaya - Fine-Tuning Sparse Neural Retrievers for E-Commerce]] — [[MICES]] 2026

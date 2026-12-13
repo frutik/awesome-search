@@ -79,3 +79,5 @@ Combined, Weaviate reports **50–90% index size reduction** on standard BEIR da
 - [[Mirror Mirror - All About Search Suggestions]] — mentions block-max WAND in the context of `search_as_you_type`
 - [[WAND and Block-Max WAND - Efficient Algorithms for Top-k Document Retrieval]] — [[Jithendrasaikilaru]]; introductory comparison of WAND and BMW with algorithm lineage from MaxScore
 - [[The Scaling Dimensions of Keyword Search]] — [[Skip Everling]] ([[Hornet]]); BM-WAND can fall below exhaustive scoring past ~7 terms on the long, uniform-weight queries agents generate. See [[Agentic Query Workload]] and [[Frontier of Search 2026]].
+
+- [[FlashRetrieve - Searching 100M+ Documents in 56 Microseconds]] — [[Sean MacAvaney]] et al.; block-max pruning moved to the GPU in [[FlashRetrieve]], scoring blocks in upper-bound order for exact top-k at 56 µs over 134M passages

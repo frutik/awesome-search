@@ -99,6 +99,8 @@ In [[Agentic Search]], the agent must infer intent to choose the right retrieval
 
 - [[Intent Drift]] — how the right answer for a query shifts over time
 
+- [[Usage Intent]] — what the customer will do with a product, rather than what the query is for; see [[How Conversational AI Changes E-commerce Search (Series)]]
+
 ## People
 
 - [[Daniel Tunkelang]] — "Mapping Search Queries To Search Intents", "Search: Intent, Not Inventory"

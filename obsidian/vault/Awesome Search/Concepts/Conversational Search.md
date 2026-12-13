@@ -71,3 +71,5 @@ Standard single-query metrics ([[NDCG]], [[MRR]]) don't capture multi-turn quali
 - [[Faceted Search]] — structured clarification as dialogue
 - [[Session-Based Evaluation]] — evaluation must span the full conversation
 - [[Search Intent]] — intent can evolve across turns
+
+- [[Usage Intent]] — in e-commerce, conversation shifts queries toward goals and situations the catalog does not record; see [[How Conversational AI Changes E-commerce Search (Series)]]

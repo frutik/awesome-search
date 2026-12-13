@@ -85,3 +85,5 @@ In [[Learning to Rank]], listwise loss functions (e.g. LambdaMART) optimize rank
 
 - [[What AI Engineers Should Know about Search]] — [[Doug Turnbull]]; LambdaMART as the canonical listwise LTR algorithm
 - [[Classic ML to Cope with Dumb LLM Judges]] — [[Doug Turnbull]]; ensemble of pairwise judges as an alternative to full listwise prompting
+
+- [[How Conversational AI Changes E-commerce Search (Series)]] — [[Andrew Kornilov]]; when a need has several solutions, relevance becomes a property of the result set, which pointwise nDCG cannot see

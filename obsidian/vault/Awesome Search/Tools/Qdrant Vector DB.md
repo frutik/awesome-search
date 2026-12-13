@@ -75,6 +75,8 @@ Key capabilities:
 
 - [[MUVERA in Qdrant - Multi-Vector Search Course]] — MUVERA prefetch via [[FastEmbed]], MaxSim rerank
 
+- [[Vector Quantization in Qdrant - Which Method to Use and What You Trade]] — which of the four quantization methods to pick, with a BEIR benchmark
+
 ## People
 - [[Ivan Pleshkov]] — TurboQuant implementation
 - [[Jonas Schulz]] — TurboQuant co-author

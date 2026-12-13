@@ -72,6 +72,8 @@ Beyond the paper: [[Qdrant]] adds length renormalization from [[RaBitQ]] (per-ve
 - [[Elasticsearch BBQ Optimized Scalar Quantization vs TurboQuant]] — Elastic's OSQ vs TurboQuant benchmarks
 - [[Big Graphs, Small Vectors - HNSW at a Billion]] — [[Hornet]] uses 2-bit TurboQuant for billion-vector HNSW because levels are fixed in advance, so each vector is encoded on arrival without training
 
+- [[Vector Quantization in Qdrant - Which Method to Use and What You Trade]] — [[Ewa Szyszka]]; at equal compression TurboQuant kept more recall than binary (32× on Quora/Cohere: 0.98 vs 0.94 rescored), and 4-bit reached 0.95 recall at half of scalar's memory
+
 ## People
 - [[Mohamed Arbi Nsibi]] — turbo4 storage datatype writeup
 - [[Ivan Pleshkov]] — Qdrant; TurboQuant implementation

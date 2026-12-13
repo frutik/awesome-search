@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2026, week 50 (Dec 7–13)</title>
+<style>
+  body { font-family: Georgia, serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #1a1a1a; }
+  h1 { font-size: 1.4rem; margin-bottom: 0; }
+  .dateline { color: #555; margin-top: 0.25rem; }
+  article { margin: 2rem 0; }
+  h2 { font-size: 1.15rem; }
+  a { color: #0b5fa5; }
+  hr { border: none; border-top: 1px solid #ddd; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<h1>Awesome Search - 2026.50</h1>
+<p class="dateline">Dec 7 – Dec 13, 2026</p>
+
+<article>
+  <h2>Local differential privacy for search</h2>
+  <p>Swapping query text for embeddings does not make search private: a 2023 study reconstructed 92% of 32-token inputs from their embeddings under specific conditions. <a href="https://frutik.github.io/awesome-search/Articles/Local-Differential-Privacy-for-Search">Local Differential Privacy for Search</a> asks where local <a href="https://frutik.github.io/awesome-search/Concepts/Differential-Privacy">differential privacy</a> — noise added on the device before anything is sent — actually fits. Noisy query vectors lose the details relevance depends on and are bypassed by any lexical or cross-encoder stage that sees the raw query; aggregate analytics, <a href="https://frutik.github.io/awesome-search/Tools/User-Behavior-Insights">User Behavior Insights</a> and <a href="https://frutik.github.io/awesome-search/Tools/Metarank">Metarank</a>-style ranking features are the more promising target. By <a href="https://frutik.github.io/awesome-search/People/Andrew-Kornilov">Andrew Kornilov</a>, prompted by <a href="https://frutik.github.io/awesome-search/People/Jeff-Zemerick">Jeff Zemerick</a>&#x27;s prototype; a survey of research, not measured results.</p>
+  <p><strong>Articles</strong>: <a href="https://frutik.github.io/awesome-search/Articles/Local-Differential-Privacy-for-Search">Local Differential Privacy for Search</a></p>
+  <p><strong>People</strong>: <a href="https://frutik.github.io/awesome-search/People/Jeff-Zemerick">Jeff Zemerick</a></p>
+  <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/Differential-Privacy">Differential Privacy</a>, <a href="https://frutik.github.io/awesome-search/Tools/User-Behavior-Insights">User Behavior Insights</a>, <a href="https://frutik.github.io/awesome-search/Tools/Metarank">Metarank</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Federated-Online-Learning-to-Rank">Federated Online Learning to Rank</a>, <a href="https://frutik.github.io/awesome-search/People/Andrew-Kornilov">Andrew Kornilov</a></p>
+</article>
+<hr>
+<article>
+  <h2>Choosing a vector quantization method in Qdrant</h2>
+  <p>Quantization buys memory with recall, and the method decides how much: <a href="https://frutik.github.io/awesome-search/Companies/Qdrant">Qdrant</a>&#x27;s scalar, binary, product and <a href="https://frutik.github.io/awesome-search/Concepts/TurboQuant">TurboQuant</a> options compress the search copy 4× to 64×. <a href="https://frutik.github.io/awesome-search/Articles/Vector-Quantization-in-Qdrant---Which-Method-to-Use-and-What-You-Trade">Vector Quantization in Qdrant - Which Method to Use and What You Trade</a> benchmarks all four on four <a href="https://frutik.github.io/awesome-search/Datasets/BEIR">BEIR</a> datasets with two embedding models and recommends starting with 4-bit TurboQuant. At equal compression TurboQuant kept more recall than <a href="https://frutik.github.io/awesome-search/Concepts/Binary-Quantization">binary</a> (0.98 vs 0.94 at 32× on Quora), and <a href="https://frutik.github.io/awesome-search/Concepts/Full-Precision-Rescoring">rescoring</a> matters most at 2 bits and below. From <a href="https://frutik.github.io/awesome-search/People/Ewa-Szyszka">Ewa Szyszka</a>; the author&#x27;s own runs on a single machine.</p>
+  <p><strong>Articles</strong>: <a href="https://frutik.github.io/awesome-search/Articles/Vector-Quantization-in-Qdrant---Which-Method-to-Use-and-What-You-Trade">Vector Quantization in Qdrant - Which Method to Use and What You Trade</a></p>
+  <p><strong>People</strong>: <a href="https://frutik.github.io/awesome-search/People/Ewa-Szyszka">Ewa Szyszka</a></p>
+  <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/Vector-Quantization">Vector Quantization</a>, <a href="https://frutik.github.io/awesome-search/Concepts/TurboQuant">TurboQuant</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Full-Precision-Rescoring">Full-Precision Rescoring</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Binary-Quantization">Binary Quantization</a>, <a href="https://frutik.github.io/awesome-search/Tools/Qdrant-Vector-DB">Qdrant Vector DB</a>, <a href="https://frutik.github.io/awesome-search/Companies/Qdrant">Qdrant</a>, <a href="https://frutik.github.io/awesome-search/Datasets/BEIR">BEIR</a>, <a href="https://frutik.github.io/awesome-search/Topics/Vector-Search-Tradeoffs">Vector Search Tradeoffs</a></p>
+</article>
+<hr>
+<article>
+  <h2>Federated online learning to rank with differential privacy</h2>
+  <p><a href="https://frutik.github.io/awesome-search/Concepts/Online-Learning-to-Rank">Online learning to rank</a> trains on live clicks, but the server that learns also sees every query and click. <a href="https://frutik.github.io/awesome-search/Concepts/Federated-Online-Learning-to-Rank">Federated Online Learning to Rank</a> keeps search and learning on the user&#x27;s device and shares only model updates; FPDGD runs pairwise differentiable gradient descent under federated averaging and adds <a href="https://frutik.github.io/awesome-search/Concepts/Differential-Privacy">differential-privacy</a> noise to clipped weights. In simulations on MQ2007 and MSLR-WEB10k with 1,000 clients it beat FOLtR-ES on offline nDCG at every privacy level tested, but with only 10 clients the noise stopped the model converging. From Wang, Liu, Zhuang and <a href="https://frutik.github.io/awesome-search/People/Guido-Zuccon">Guido Zuccon</a> at ICTIR 2021.</p>
+  <p><strong>Articles</strong>: <a href="https://frutik.github.io/awesome-search/Articles/Effective-and-Privacy-preserving-Federated-Online-Learning-to-Rank">Effective and Privacy-preserving Federated Online Learning to Rank</a></p>
+  <p><strong>Concepts</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/Online-Learning-to-Rank">Online Learning to Rank</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Federated-Online-Learning-to-Rank">Federated Online Learning to Rank</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Differential-Privacy">Differential Privacy</a></p>
+  <p><strong>People</strong>: <a href="https://frutik.github.io/awesome-search/People/Guido-Zuccon">Guido Zuccon</a></p>
+  <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/Learning-to-Rank">Learning to Rank</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Click-Models">Click Models</a></p>
+</article>
+<hr>
+<article>
+  <h2>Usage intent: what shoppers want a product for</h2>
+  <p>Shoppers talking to a <a href="https://frutik.github.io/awesome-search/Concepts/Conversational-Search">conversational</a> interface describe goals and situations, while catalogs describe what products are. <a href="https://frutik.github.io/awesome-search/Articles/How-Conversational-AI-Changes-E-commerce-Search-(Series)">How Conversational AI Changes E-commerce Search (Series)</a> argues that <a href="https://frutik.github.io/awesome-search/Concepts/Usage-Intent">usage intent</a> should become its own catalog dimension, linked to product properties, and that relevance then becomes a property of the whole result set. Part two mines it from 5,000 outdoor-gear reviews in <a href="https://frutik.github.io/awesome-search/Datasets/Amazon-Reviews-2023">Amazon Reviews 2023</a> with a 9B local model: 58% of reviews state a use, camping spans nine of ten product types, and outcomes differ by intent. The raw intents still need heavy normalisation. By <a href="https://frutik.github.io/awesome-search/People/Andrew-Kornilov">Andrew Kornilov</a>.</p>
+  <p><strong>Articles</strong>: <a href="https://frutik.github.io/awesome-search/Articles/How-Conversational-AI-Changes-E-commerce-Search-(Series)">How Conversational AI Changes E-commerce Search (Series)</a></p>
+  <p><strong>Concepts</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/Usage-Intent">Usage Intent</a></p>
+  <p><strong>Datasets</strong>: <a href="https://frutik.github.io/awesome-search/Datasets/Amazon-Reviews-2023">Amazon Reviews 2023</a></p>
+  <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/Search-Intent">Search Intent</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Conversational-Search">Conversational Search</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Listwise-Relevance-Evaluation">Listwise Relevance Evaluation</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Knowledge-Graph-Search">Knowledge Graph Search</a>, <a href="https://frutik.github.io/awesome-search/Topics/E-commerce-Search">E-commerce Search</a>, <a href="https://frutik.github.io/awesome-search/People/Andrew-Kornilov">Andrew Kornilov</a>, <a href="https://frutik.github.io/awesome-search/Companies/Shopify">Shopify</a></p>
+</article>
+<hr>
+<article>
+  <h2>FlashRetrieve: exact sparse retrieval on a GPU</h2>
+  <p>Sparse retrieval stayed on the CPU while GPUs transformed dense search; <a href="https://frutik.github.io/awesome-search/Tools/FlashRetrieve">FlashRetrieve</a> moves the block-max pruning behind <a href="https://frutik.github.io/awesome-search/Concepts/Block-Max-WAND">Block-Max WAND</a> onto a single GPU and keeps the top-k exact for both <a href="https://frutik.github.io/awesome-search/Concepts/BM25">BM25</a> and <a href="https://frutik.github.io/awesome-search/Concepts/SPLADE">SPLADE</a>. It bounds every 64-document block in parallel, scores blocks highest-bound first in shared memory, and stops once no remaining block can beat a rising threshold. The authors report 56 µs mean BM25 latency over 134M <a href="https://frutik.github.io/awesome-search/Datasets/MS-MARCO">MS MARCO</a> v2 passages on one RTX PRO 6000, against 4,121 µs for PISA&#x27;s MaxScore, and pitch the speed at the <a href="https://frutik.github.io/awesome-search/Concepts/Agentic-Query-Workload">Agentic Query Workload</a>. From <a href="https://frutik.github.io/awesome-search/People/Sean-MacAvaney">Sean MacAvaney</a>, <a href="https://frutik.github.io/awesome-search/People/Nicola-Tonellotto">Nicola Tonellotto</a> and colleagues; all figures are author-reported.</p>
+  <p><strong>Articles</strong>: <a href="https://frutik.github.io/awesome-search/Articles/FlashRetrieve---Searching-100M+-Documents-in-56-Microseconds">FlashRetrieve - Searching 100M+ Documents in 56 Microseconds</a></p>
+  <p><strong>People</strong>: <a href="https://frutik.github.io/awesome-search/People/Sean-MacAvaney">Sean MacAvaney</a>, <a href="https://frutik.github.io/awesome-search/People/Nicola-Tonellotto">Nicola Tonellotto</a></p>
+  <p><strong>Tools</strong>: <a href="https://frutik.github.io/awesome-search/Tools/FlashRetrieve">FlashRetrieve</a></p>
+  <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/Block-Max-WAND">Block-Max WAND</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Sparse-Vector-Retrieval">Sparse Vector Retrieval</a>, <a href="https://frutik.github.io/awesome-search/Concepts/SPLADE">SPLADE</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Learned-Sparse-Retrieval">Learned Sparse Retrieval</a>, <a href="https://frutik.github.io/awesome-search/Datasets/MS-MARCO">MS MARCO</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Agentic-Query-Workload">Agentic Query Workload</a>, <a href="https://frutik.github.io/awesome-search/Topics/Extreme-Search-Systems">Extreme Search Systems</a></p>
+</article>
+
+<hr>
+<p>Best,<br>Andrew</p>
+
+</body>
+</html>

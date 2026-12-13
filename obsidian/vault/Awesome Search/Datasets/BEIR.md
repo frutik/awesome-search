@@ -98,6 +98,8 @@ BEIR is the shared yardstick across the retrieval-model notes:
 
 - [[BlitzRank - Principled Zero-shot Ranking Agents with Tournament Graphs]] — eight BEIR sets (TREC-COVID, NFCorpus, Signal-1M, News, Robust04, Touché, DBPedia, SciFact) used to benchmark [[BlitzRank]] LLM reranking
 
+- [[Vector Quantization in Qdrant - Which Method to Use and What You Trade]] — SciFact, NFCorpus, FiQA and Quora as a quantization benchmark (recall@10 vs float32, nDCG@10 vs judgments)
+
 ## Related Concepts
 
 - [[NDCG]] · [[NDCG Variants]] — the reported metric and its incompatible conventions

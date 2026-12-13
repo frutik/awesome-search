@@ -67,6 +67,8 @@ Sparse vectors map naturally to inverted indexes:
 ```
 Retrieval uses standard posting list intersection + scoring — benefiting from decades of IR optimization.
 
+On GPUs: [[FlashRetrieve]] runs exact top-k sparse retrieval ([[BM25]], [[SPLADE]]) on a single GPU with block-based dynamic pruning, reporting 56 µs mean BM25 latency over 134M MS MARCO v2 passages — see [[FlashRetrieve - Searching 100M+ Documents in 56 Microseconds]].
+
 ## In Hybrid Search
 
 [[Hybrid Search]] typically combines sparse + dense:

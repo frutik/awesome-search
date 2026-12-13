@@ -179,3 +179,5 @@ Start at Level 1. Only move up if A/B test shows improvement.
 - [[Tuning BM25 for E-commerce Search]] — field-by-field `k1`/`b` tuning for product data, and why it matters more in marketplaces
 - [[How Etsy Uses LLMs to Improve Search Relevance]] — LLM-anchored semantic relevance as a signal alongside engagement, distilled for real-time production use
 - [[E-commerce Search Evaluation Datasets]] — ESCI, ESCI-S, WANDS and Home Depot compared: label schemes, which to use when, and why one catalog's results don't transfer to another
+
+- [[Usage Intent]] · [[How Conversational AI Changes E-commerce Search (Series)]] — conversational shoppers describe goals, not products; extracting usage intents from [[Amazon Reviews 2023|customer reviews]] to bridge the catalog gap

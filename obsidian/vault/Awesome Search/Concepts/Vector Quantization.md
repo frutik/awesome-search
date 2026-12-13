@@ -102,6 +102,8 @@ Quantized indexes are fast for candidate retrieval but imprecise. Standard pract
 - [[TurboQuant in Qdrant]] — [[Ivan Pleshkov]] & [[Jonas Schulz]]; Qdrant 1.18 full implementation with RaBitQ extensions
 - [[Introducing Autofaiss - An Automatic K-Nearest-Neighbor Indexing Library At Scale]] — [[Victor Paltz]] & [[Romain Beaumont]] ([[Criteo]]); product quantization explained, and automatic FAISS index selection
 
+- [[Vector Quantization in Qdrant - Which Method to Use and What You Trade]] — [[Ewa Szyszka]] ([[Qdrant]]); scalar, binary, product and TurboQuant benchmarked on four BEIR datasets; start with 4-bit TurboQuant
+
 ## People
 - [[Thomas Veasey]] — Elastic; BBQ and OSQ design
 - [[Ivan Pleshkov]] — Qdrant; TurboQuant + RaBitQ hybrid implementation

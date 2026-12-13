@@ -77,6 +77,8 @@ embedding compression, reranking, sparse retrieval, and metric definitions. Nota
 
 - [[RouterRetriever - Routing over a Mixture of Expert Embedding Models]] — the single MS MARCO-trained encoder is the baseline that routed domain experts beat on BEIR
 
+- [[FlashRetrieve - Searching 100M+ Documents in 56 Microseconds]] — efficiency benchmark: [[FlashRetrieve]] on MS MARCO dev (8.8M) and the 134M-passage MS MARCO v2
+
 ## Related Concepts
 
 - [[Precision and Recall]] — the metric most often reported against MS MARCO

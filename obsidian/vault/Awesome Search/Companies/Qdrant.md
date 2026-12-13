@@ -38,6 +38,8 @@ Open-source vector database and similarity search engine. Specializes in high-pe
 
 - [[Chadha Sridi]] — co-author of the Jev experiments
 
+- [[Ewa Szyszka]] — quantization selection guide
+
 ## Articles
 - [[TurboQuant in Qdrant]]
 
@@ -52,6 +54,8 @@ Open-source vector database and similarity search engine. Specializes in high-pe
 - [[Jevjitsu - How We Tried Generalized Classifiers on Everything]] — [[Andrei Cristea]] & [[Chadha Sridi]]; [[Jev]] for reranking, Jev-scored [[MMR]], tiered category filter/boost on payloads, and topic-boundary chunking on [[QASPER]]
 
 - [[MUVERA in Qdrant - Multi-Vector Search Course]]
+
+- [[Vector Quantization in Qdrant - Which Method to Use and What You Trade]] — [[Ewa Szyszka]]
 
 ## Videos
 - [[Evgeniya Sukhodolskaya - Fine-Tuning Sparse Neural Retrievers for E-Commerce]] — [[MICES]] 2026

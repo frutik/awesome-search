@@ -128,6 +128,8 @@ The trap on this axis is assuming a compression budget rather than measuring it.
 0.879 recall, 384→100 drops to 0.5714, 384→50 collapses to 0.2029. Degradation is steeply
 non-linear and model-specific.
 
+[[Vector Quantization in Qdrant - Which Method to Use and What You Trade]] measures this axis directly in one engine: scalar, binary, product and [[TurboQuant]] on four BEIR datasets. Rescored, the best methods stay within 0.01 recall of float32; 4-bit TurboQuant reaches 0.95 recall at half of scalar's memory, and below 2 bits rescoring is what keeps recall up.
+
 ## Axis 3 — Filtering
 
 Metadata predicates are where ANN's guarantees quietly stop holding, and the cost depends on

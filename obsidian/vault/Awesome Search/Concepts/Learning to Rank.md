@@ -159,6 +159,8 @@ A model trained on clicks over its own rankings eats its own output: users click
 - [[LTR Feature Engineering]] — taxonomy of ranking features (product attributes, query×doc interactions, personalization signals, behavioral features) and selection strategy
 - [[Kendall Rank Correlation]] — diagnostic for how much a reranker changed the candidate order, distinct from NDCG-style quality metrics
 
+- [[Online Learning to Rank]] — learning from live clicks instead of labels; its privacy-preserving form is [[Federated Online Learning to Rank]]
+
 ## Articles
 
 - [[What AI Engineers Should Know about Search]] — [[Doug Turnbull]]; accessible LTR primer covering SVMRank, LambdaMART, feature orthogonality, multi-stage reranking

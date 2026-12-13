@@ -123,6 +123,10 @@ Three anchors at very different points on the curve:
 - [[How to Really Scale Autocomplete]]: **416 req/s at p99 ≤ 45 ms** on a warm index — a reminder that
   autocomplete runs at a multiple of search QPS, because it fires per keystroke.
 
+A fourth, at the hardware end: [[FlashRetrieve]] reports **56 µs mean BM25 latency over 134M
+passages and 30,000+ QPS batched on a single GPU**, by moving block-max pruning off the CPU — see
+[[FlashRetrieve - Searching 100M+ Documents in 56 Microseconds]].
+
 ## Write / Update Rate
 
 Near-real-time indexing running *concurrently* with search — inventory changes, social feeds, log

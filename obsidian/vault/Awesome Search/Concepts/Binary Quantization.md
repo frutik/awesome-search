@@ -33,6 +33,8 @@ Vanilla BQ works well only on **isotropic, zero-mean** embeddings where dimensio
 
 **Rescoring**: the standard fix for recall loss. Retrieve a large candidate set via BQ (fast), then rescore with full float32 vectors (accurate). Rescoring at 10× overretrieve recovers most of the recall loss.
 
+In [[Qdrant]]'s BEIR benchmark ([[Vector Quantization in Qdrant - Which Method to Use and What You Trade]]), 1-bit binary without oversampling sat at 0.82 recall@10, and at equal compression [[TurboQuant]] kept more recall (32× on Quora: 0.94 vs 0.98 with Cohere, 0.84 vs 0.94 with BGE) while binary scored faster.
+
 ## Variants and Improvements
 
 ### BBQ — Better Binary Quantization (Elasticsearch)

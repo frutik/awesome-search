@@ -25,6 +25,10 @@ Search practitioner and writer focused on e-commerce search, retrieval, and rele
 - Arguing, in reply to [[Andreas Wagner]]'s critique of [[NDCG]] ([[Why nDCG Misleads eCommerce Search]]), that teams adopt nDCG not because of papers but because no clear, implementable alternative exists
 
 ## Articles
+- [[Local Differential Privacy for Search]] — where local [[Differential Privacy]] fits in search: weak for live hybrid retrieval, promising for analytics and aggregate LTR features
+
+- [[How Conversational AI Changes E-commerce Search (Series)]] — two-part series: why conversational shoppers need [[Usage Intent]] in the catalog, and an experiment extracting it from [[Amazon Reviews 2023|Amazon reviews]] with a local language model
+
 - [[LLM as Judges - A Vocabulary]] — nine judge-evaluation terms (agreement, inter-judge and ordinal/binary agreement, self-consistency, qrels, adjudication, distilled student, calibration, jury) and the narrower claim each one makes; written from his AI-as-judge work in [[Quepid]]
 
 - [[Calibrate Before You Trust]] — the case for [[Judge Calibration]]: measure an AI judge against a reference on frozen pairs, at both pair and rank level, before trusting it, and chain the measurement through escalating judges

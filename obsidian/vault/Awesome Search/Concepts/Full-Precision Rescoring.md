@@ -53,6 +53,8 @@ Rescoring only reorders what the first pass found. A true neighbor the quantized
 - [[Big Graphs, Small Vectors - HNSW at a Billion]]
 - [[Text, Filters, and Now Vectors in One Postgres Index]]
 
+- [[Vector Quantization in Qdrant - Which Method to Use and What You Trade]] — rescoring matters most at 2 bits and below (1-bit binary 0.79 → 0.94 recall on Quora/Cohere) and cost at most 0.04 ms server p95
+
 ## Topics
 
 - [[Vector Search Tradeoffs]]

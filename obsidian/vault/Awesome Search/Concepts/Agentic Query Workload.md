@@ -43,6 +43,8 @@ The response: query execution and scoring strategies that **adapt to query struc
 - [[This Is What Agentic Retrieval Looks Like]] — [[Jo Kristian Bergum]]; the query-side analysis
 - [[The Scaling Dimensions of Keyword Search]] — [[Skip Everling]]; the serving-side cost analysis
 
+- [[FlashRetrieve - Searching 100M+ Documents in 56 Microseconds]] — [[Sean MacAvaney]] et al.; cites agent query volume as the reason exact sparse retrieval needs GPU-level throughput
+
 ## Topics
 
 - [[Frontier of Search 2026]]

@@ -39,6 +39,8 @@ E-commerce platform powering 2M+ merchant stores. Internally operates the Shopif
 - [[Building Smarter Search Products - 3 Steps for Evaluating Search Algorithms]]
 - [[Finding the Relevance Cutoff - When to Stop Showing Search Results]]
 
+- [[How Conversational AI Changes E-commerce Search (Series)]] — cites the [Shopify Standard Product Taxonomy](https://github.com/Shopify/product-taxonomy) as an example of usage carried only as thin attributes (Activity, Best uses)
+
 ## Key Talks
 
 - [[Haystack US 2022 - Bayesian Optimization of Relevance at Shopify]] — [[Doug Turnbull]] & [[Andy Toulis]]
