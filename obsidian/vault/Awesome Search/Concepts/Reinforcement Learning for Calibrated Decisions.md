@@ -95,10 +95,10 @@ favourable or not — is evidence about RLCD specifically.
 - [[Knowledge Distillation]] — the other route to a small, fast scorer
 
 ## Related Notes
-
 - [[Jev]] — the model trained this way
 - [[TypeSafe]] — the company
 - [[Introducing System One Models & Jev]] — the source
 - [[Hev meets Jev]] — where the calibration was independently measured
-
 - [[Jev and the Return of AI-ML Engineering]] — [[Han-chung Lee]]; "calibrated to what?", and the base-model-versus-RLCD question
+- [[How Decision Models Are Trained]] — [[Ritvik Rastogi]]; a published calibration recipe for decision models: supervised soft cross-entropy plus post-hoc [[Temperature Scaling]]
+

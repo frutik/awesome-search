@@ -127,7 +127,6 @@ the comparison has to be made. See [[Zero-Shot Retrieval]].
 - [[Macro and Micro Averaging]] — the macro F1 used to measure quality loss across Etsy's cascade
 
 ## Articles
-
 - [[Improving Search Ranking with Few-Shot Prompting of LLMs]] — [[Jo Kristian Bergum]] ([[Vespa]]);
   3B generative teacher → 22M cross-encoder, via synthetic data
 - [[Improving Zero-Shot Ranking with Vespa Hybrid Search - part two]] — the out-of-domain cost of
@@ -136,3 +135,6 @@ the comparison has to be made. See [[Zero-Shot Retrieval]].
   than a single teacher
 - [[How Etsy Uses LLMs to Improve Search Relevance]] — explicit three-tier LLM annotator → teacher → student
   cascade for real-time semantic relevance
+- [[How Decision Models Are Trained]] — soft labels from a teacher model's answers averaged over three
+  samples, used to train a [[System One Model|decision model]]
+

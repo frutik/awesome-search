@@ -62,7 +62,7 @@ The practitioners, researchers, and educators who shape the search and IR field.
 - [[Quynh Nguyen]]
 
 ## R
-- [[Ravi Theja]] · [[Ravindra Harige]] · [[Rene Kriegler]] · [[Ritik Jain]] · [[Roberto Pagano]] · [[Roger Oriol]] · [[Roman Grebennikov]] · [[Roshmita Dey]] · [[Roy Keyes]] · [[Rudolf Batt]]
+- [[Ravi Theja]] · [[Ravindra Harige]] · [[Rene Kriegler]] · [[Ritik Jain]] · [[Ritvik Rastogi]] · [[Roberto Pagano]] · [[Roger Oriol]] · [[Roman Grebennikov]] · [[Roshmita Dey]] · [[Roy Keyes]] · [[Rudolf Batt]]
 
 ## S
 - [[Sai Yashwanth]] · [[Sami Maameri]] · [[Sergey Feldman]] · [[Shane Connelly]] · [[Shaw Talebi]] · [[Shay Banon]] · [[Shib Sankar Dasgupta]] · [[Shun Tsukagoshi]] · [[Siegfried Schüle]] · [[Skip Everling]] · [[Soraya Hausl]] · [[Steffen Rendle]] · [[Stéphane Clinchant]] · [[Steven Truitt]] · [[Stuart Cam]] · [[Sujit Pal]] · [[Susan Liu]]

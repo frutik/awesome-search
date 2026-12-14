@@ -55,6 +55,8 @@ Full fine-tuning updates O(d×k) parameters. LoRA updates O((d+k)×r) — orders
 
 For embedding models specifically: LoRA fine-tuning with contrastive loss achieves comparable recall to full fine-tuning at a fraction of the compute. See [[Fine-Tuning Qwen3 Embeddings for Product Category Classification]] (LoRA on 615M-param model, 0.836 macro-F1).
 
+- **Decision models**: [[How Decision Models Are Trained]] ([[Ritvik Rastogi]]) puts LoRA adapters on every attention and MLP projection of a frozen LLM and trains it with soft cross-entropy to output calibrated probabilities over single-token option codes — a [[System One Model]] without new parameters beyond the adapters.
+
 ## vs. Full Fine-tuning
 
 | | Full fine-tuning | LoRA |

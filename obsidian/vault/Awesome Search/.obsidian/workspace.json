@@ -190,6 +190,10 @@
   },
   "active": "338c94fc857e4fb1",
   "lastOpenFiles": [
+    "History/2026.51.md",
+    "Concepts/Temperature Scaling.md",
+    "People/Ritvik Rastogi.md",
+    "Articles/How Decision Models Are Trained.md",
     "People/Jeff Zemerick.md",
     "Articles/Local Differential Privacy for Search.md",
     "People/Ewa Szyszka.md",
@@ -212,10 +216,6 @@
     "Concepts/Full-Precision Rescoring.md",
     "Articles/Deal With It - On Better Schedules for Listwise Reranking.md",
     "Articles/Text, Filters, and Now Vectors in One Postgres Index.md",
-    "Articles/Big Graphs, Small Vectors - HNSW at a Billion.md",
-    "Concepts/Adaptive Retrieval.md",
-    "Concepts/Evidence Sufficiency.md",
-    "Tools/RAGFlow.md",
     "Без назви"
   ]
 }

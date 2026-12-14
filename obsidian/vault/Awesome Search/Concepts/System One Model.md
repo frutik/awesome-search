@@ -98,6 +98,17 @@ past this vendor: **for small prefills, the latency and cost gap between autoreg
 non-autoregressive models is negligible**, and a relevance judgment over one passage is a small
 prefill. On that reading, what is left of the category is the calibration claim alone.
 
+## A Minimal Training Recipe
+
+[[How Decision Models Are Trained]] ([[Ritvik Rastogi]]) describes how a decision model of this
+shape can be built from an unchanged LLM. Options get single-token codes; the logits at those
+codes after an `ANSWER:` marker are softmaxed over the codes alone, so no parameters are added.
+Training is soft cross-entropy against gold or teacher-averaged distributions with [[LoRA]]
+adapters on a frozen backbone, followed by one fitted [[Temperature Scaling|temperature]] for
+calibration, checked with [[Expected Calibration Error]]. The article names no product; how
+[[TypeSafe]] trains [[Jev]] remains unpublished — see
+[[Reinforcement Learning for Calibrated Decisions]].
+
 ## Limits
 
 Worth holding alongside the category, from both the announcement and the independent run:
@@ -122,9 +133,10 @@ Worth holding alongside the category, from both the announcement and the indepen
 - [[Query Routing]] — classification and branching, the archetypal use case
 
 ## Related Notes
-
 - [[Jev]] — the first model of this class
 - [[TypeSafe]] — the company that coined the term
 - [[Introducing System One Models & Jev]] — the announcement
 - [[Hev meets Jev]] — the independent evaluation in a search setting
 - [[Jev and the Return of AI-ML Engineering]] — [[Han-chung Lee]]; the objection that the category names a speed rather than a class
+- [[How Decision Models Are Trained]] — [[Ritvik Rastogi]]; a training recipe for a decision model built on an unchanged LLM
+

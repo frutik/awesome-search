@@ -77,6 +77,13 @@ most reports omit: it does not establish predictive value. ECE answers whether t
 their promises, not whether the model is worth using — the same separation the base-rate
 degenerate case makes above.
 
+[[How Decision Models Are Trained]] ([[Ritvik Rastogi]]) uses 15 equal-width bins, following Guo
+et al., and walks through the computation from scratch — a weather forecaster over 25 days
+(ECE 0.16) and ten made-up questions (ECE 0.14) — before applying it to a simulation where
+[[Temperature Scaling]] cut ECE from 0.172 to 0.008 with accuracy unchanged at 57.3%. Because
+the true temperature there is known, it is a clean demonstration that ECE moves while accuracy
+does not.
+
 ## Cautions
 
 - **Binning choices move the number.** Equal-width and equal-mass bins give different answers;
@@ -88,18 +95,19 @@ degenerate case makes above.
   see [[Calibrated Relevance Probability]] and [[Out-of-Time Validation]].
 
 ## Related Concepts
-
 - [[Brier Score]] — the companion metric ECE decomposes part of
 - [[Calibrated Relevance Probability]] — the property being measured
 - [[Reinforcement Learning for Calibrated Decisions]] — a training objective aimed at it
+- [[Temperature Scaling]] — a post-hoc calibration step that ECE is used to check
 - [[NDCG]] · [[MRR]] — ranking metrics invariant to calibration entirely
 - [[Staged Judging]] — the pattern that depends on the buckets meaning what they say
 - [[Out-of-Time Validation]] — re-measuring when the distribution moves
 - [[Search Evaluation]] — the wider practice
 
 ## Related Articles
-
 - [[Adapting Jev to Your Domain with GEPA]] — [[Praneeth Paikray]]; 10-bin ECE before and after prompt optimization
 - [[Hev meets Jev]] — [[Hev]]; the same check done as buckets on BEIR
 - [[Jev and the Return of AI-ML Engineering]] — [[Han-chung Lee]]; ECE on toy and UCI distributions, plus a cited 7-of-8 failure rate
 - [[Introducing System One Models & Jev]] — the calibration claim these measurements test
+- [[How Decision Models Are Trained]] — [[Ritvik Rastogi]]; worked 15-bin ECE examples and a temperature-scaling simulation
+

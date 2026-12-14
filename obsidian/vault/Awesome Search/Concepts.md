@@ -69,7 +69,7 @@ The IR fundamentals that underpin everything in search. Don't try to read all of
 - [[Scalar Quantization]] · [[Score Normalization]] · [[Search Architecture]] · [[Search Evaluation]] · [[Search Governance]] · [[Search Intent]] · [[Search Results Explainability]] · [[Search Scopes]] · [[Search Team]] · [[Search-R1]] · [[Semantic Boosting]] · [[Semantic IDs]] · [[Semantic Relevance]] · [[Semantic Search]] · [[Session-Based Evaluation]] · [[Set-Theoretic Embeddings]] · [[Sharding]] · [[Signal Downboosting]] · [[SIRA]] · [[Sparse Embeddings]] · [[Sparse Vector Retrieval]] · [[Spelling Correction]] · [[SPLADE]] · [[Staged Judging]] · [[Statistical Significance in Search Evaluation]] · [[Steering Vectors]] · [[Stopwords]] · [[Synonyms]] · [[Synthetic Query Generation]] · [[System One Model]]
 
 ## T
-- [[t-SNE]] · [[Task-Aware Embeddings]] · [[Text Chunking]] · [[TIGER]] · [[Token Pooling]] · [[Tokenization]] · [[TurboQuant]]
+- [[t-SNE]] · [[Task-Aware Embeddings]] · [[Temperature Scaling]] · [[Text Chunking]] · [[TIGER]] · [[Token Pooling]] · [[Tokenization]] · [[TurboQuant]]
 
 ## U
 - [[UDCG]] · [[UMAP]] · [[Unified Search Index]]
