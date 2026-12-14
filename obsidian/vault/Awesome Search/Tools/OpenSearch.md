@@ -139,6 +139,8 @@ The gap is largest on complex, high-throughput workloads. At smaller scales the 
 - [[What is OpenSearch and Why You Should Use It]] — [[Leo Schuster]] / [[Bonsai]]; introductory explainer (the Elasticsearch fork, SSPL→Apache 2.0, plugins)
 - [[Amazon OpenSearch Service now offers AI-assisted migrations]] — [[Amazon Web Services]]; agentic Migration Assistant moving Solr/ES/OpenSearch → Amazon OpenSearch; see [[Migration between Search Engines]]
 
+- [[Querqy for OpenSearch plugin version 2.0]] — [[Querqy]] as a search-pipeline processor (response decorations, rule filters on the k-NN leg), and a core plugin installable on Amazon OpenSearch Service
+
 ## Comparison
 
 - [[Elasticsearch vs OpenSearch]] — licensing, performance, feature differences, and when to choose each

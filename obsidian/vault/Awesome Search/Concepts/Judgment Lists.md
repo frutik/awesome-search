@@ -71,6 +71,8 @@ For large corpora it's infeasible to judge all documents. **Pooling**: run multi
 
 (Unrelated to the representation-level senses of the word — see [[Pooling]] for the disambiguation.)
 
+How to score those holes — as irrelevant, dropped (Sakai's condensed list), or graded by an AI judge — is covered in [[Unjudged Documents]], with a measured case in [[Your judgment list has holes in it]].
+
 ## Tools
 
 - **Quepid** (OpenSource Connections): web UI for managing judgments, computing NDCG

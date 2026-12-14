@@ -118,6 +118,8 @@ that is where pooling bias comes from: a new system that surfaces good non-poole
 penalised for it. Building the pool from a single retrieval technique concentrates the bias further.
 See [[Judgment Lists]] and [[Improving retrieval with LLM-as-a-judge]].
 
+What to do with the results outside the pool is its own question — see [[Unjudged Documents]].
+
 ### Behavioral sequence pooling
 
 Compressing a variable-length user interaction history into one fixed-size representation via mean,

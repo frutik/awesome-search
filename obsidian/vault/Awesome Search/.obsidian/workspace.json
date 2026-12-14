@@ -190,6 +190,11 @@
   },
   "active": "338c94fc857e4fb1",
   "lastOpenFiles": [
+    "Tools/Searchnik.md",
+    "Articles/Querqy for OpenSearch plugin version 2.0.md",
+    "People/Russ Cam.md",
+    "Concepts/Unjudged Documents.md",
+    "Articles/Your judgment list has holes in it.md",
     "History/2026.51.md",
     "Concepts/Temperature Scaling.md",
     "People/Ritvik Rastogi.md",
@@ -211,11 +216,6 @@
     "People/Sean MacAvaney.md",
     "Tools/FlashRetrieve.md",
     "Articles/FlashRetrieve - Searching 100M+ Documents in 56 Microseconds.md",
-    "Concepts/DealRank.md",
-    "History/2026.48.md",
-    "Concepts/Full-Precision Rescoring.md",
-    "Articles/Deal With It - On Better Schedules for Listwise Reranking.md",
-    "Articles/Text, Filters, and Now Vectors in One Postgres Index.md",
     "Без назви"
   ]
 }

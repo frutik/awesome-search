@@ -257,6 +257,8 @@ Three experiments published within ten days of each other (late September to ear
 - A per-sentence-gap "does a new topic start here?" Noul gives a chunker that beat fixed, recursive and embedding chunkers on [[QASPER]].
 
 The common thread is the one [[JEV vs LLM - Your Software Doesn't Want a Conversation It Wants a Decision|Sajith K]] drew: the model is a decision layer, and the design work is choosing which decisions to ask it for and what code does with the probabilities.
+
+**Filling holes in a judgment list.** In [[Your judgment list has holes in it]] ([[Russ Cam]], [[Releval]]), Jev grades only the [[Unjudged Documents|unjudged results]] in a [[WANDS Dataset|WANDS]] evaluation and leaves the human labels alone. It agreed with the WANDS label on 77% of results on the three-level scale, and filling 1,461 holes cost about eight cents. Used this way, the tuned-query gain settled at +0.032 NDCG@10, and three other judges agreed within a few thousandths. Used alone with the labels dropped, Jev flipped the winner on 65 and 47 queries; filling only the holes cut that to 7 and 4. That is the practical line between a judge good enough to fill gaps and one good enough to replace labels.
 ## Related Concepts
 
 - [[Reranking]] — the use case this note documents

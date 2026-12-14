@@ -9,7 +9,7 @@ Chronological log of batches added to this knowledge graph. Actual entries live 
 weekly files under `History/` — one file per ISO week, named `<year>.<week>.md`.
 Newest on top. Approximate note-count history: [[History Stats]].
 
-- [[2026.51]] — Dec 14 – Dec 20, 2026 (1 entry)
+- [[2026.51]] — Dec 14 – Dec 20, 2026 (3 entries)
 - [[2026.50]] — Dec 7 – Dec 13, 2026 (5 entries)
 - [[2026.48]] — Nov 23 – Nov 29, 2026 (4 entries)
 - [[2026.47]] — Nov 16 – Nov 22, 2026 (1 entry)

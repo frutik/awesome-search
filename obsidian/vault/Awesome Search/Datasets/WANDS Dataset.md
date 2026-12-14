@@ -74,6 +74,8 @@ Home goods search has distinct challenges compared to general e-commerce:
 - [[Jevjitsu - How We Tried Generalized Classifiers on Everything]] — [[Qdrant]]; 240 held-out queries measuring relevance against near-duplicates and product-class variety
 - [[Search golden sets are anything but]] — average NDCG-m@10 of about 0.77 here versus closer to 0.93 for ESCI, suggesting more queries with few relevant results
 
+- [[Your judgment list has holes in it]] — [[Russ Cam]]; even WANDS's dense labels leave holes in a tuned system's top ten (coverage 74% → 89%), and grading them shrank a +0.097 NDCG@10 lift to +0.032 ([[Unjudged Documents]])
+
 ## Source
 
 - Repo: https://github.com/wayfair/WANDS

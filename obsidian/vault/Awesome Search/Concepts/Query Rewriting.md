@@ -66,6 +66,8 @@ Because a rewrite can lose information the ranker still needs, the same context 
 
 - [[Query Understanding - Query Rewriting Overview]] — [[Daniel Tunkelang]]'s overview, part of the Query Understanding series
 
+- [[Querqy for OpenSearch plugin version 2.0]] — [[Querqy]] rules run as an [[OpenSearch]] search-pipeline processor and report back which rules fired
+
 ## Videos
 
 - [[Hajer Bouafif - Personalize Search Results with OpenSearch Agentic Memory]] — memory-driven query enrichment in [[OpenSearch]]

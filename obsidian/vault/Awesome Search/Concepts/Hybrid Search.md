@@ -227,6 +227,8 @@ GET /products/_search
 - [[How to Tune Hybrid Search in Qdrant]] — [[Dylan Couzon]]; RRF vs. DBSF and RRF parameter tuning, measured across five datasets
 - [[Hybrid Queries - Qdrant]] — RRF and DBSF fusion query reference
 
+- [[Querqy for OpenSearch plugin version 2.0]] — rule-based query rewriting used to reach only the lexical leg; as an [[OpenSearch]] search-pipeline processor, [[Querqy]]'s query-dependent filters now apply to the vector leg too
+
 ## Case Studies
 
 - [[Vespa - Ranking Without Labels on CORD-19]] — hybrid fusion as stage 3 of 4

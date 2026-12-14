@@ -257,6 +257,8 @@ escalation, rather than a sampled subset extrapolated to the whole.
 - [[FActScore - Fine-grained Atomic Evaluation of Factual Precision]] — [[Sewon Min]] et al.; claim-level factual precision against a knowledge source
 - [[Long-form Factuality in Large Language Models]] — [[Jerry Wei]] et al.; SAFE, a search-agent judge rating each claim
 
+- [[Your judgment list has holes in it]] — [[Russ Cam]]; an AI judge filling only the [[Unjudged Documents|unjudged results]] while human labels stay, on [[WANDS Dataset|WANDS]]: four judges agreed within a few thousandths, but the same judge replacing the labels flipped the winner on dozens of queries
+
 ## People
 
 - [[Andrew Kornilov]] — the four-level agreement framing

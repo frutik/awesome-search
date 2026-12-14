@@ -19,6 +19,7 @@ Search consulting firm and tooling company. Authors of many foundational search 
 
 - **[[Quepid]]** — web-based search relevance evaluation platform; run NDCG/P@K queries against a live search engine, manage judgment lists, track quality over time
 - **Elasticsearch Learning to Rank plugin** — the o19s `elasticsearch-learning-to-rank` plugin (2017); see [[Elasticsearch Learning to Rank]]
+- **[[Searchnik]]** — editor for creating, reviewing and approving [[Querqy]] rules. OSC's Searchnik site also announces Querqy releases, e.g. [[Querqy for OpenSearch plugin version 2.0]].
 - OSC also drove OpenSearch's native [[Search Relevance Workbench]]
 
 > [!note]

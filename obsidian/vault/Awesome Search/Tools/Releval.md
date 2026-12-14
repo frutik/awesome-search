@@ -61,6 +61,12 @@ A query is either a plain string or a JSON object with a `query` property plus a
 
 The documentation is unusually careful about what this is for: AI judging is positioned for query sets too large to grade exhaustively, for fast iteration, as a consistent re-runnable baseline rater, and for seeding a list that humans then refine — with the explicit caveat that it "is not a replacement for thoughtful human judging on smaller, high-value query sets." That is the correct framing of the technique, and worth noting because vendor material on LLM judges often is not.
 
+##### Unjudged results, coverage and precedence
+
+By default Releval scores [[Unjudged Documents|unjudged results]] as not relevant, and reports **judged coverage** — the share of top-K results that carry a grade — next to each run. When several sources grade the same result, precedence decides: a member's own grade first, then a people-made judgment list, then an in-app AI judge, then a model-made list. That ordering is what lets an AI judge fill only the holes while human labels stay authoritative, and a member can override a list's grade for one result.
+
+[[Your judgment list has holes in it]] ([[Russ Cam]], the founder) uses exactly this on [[WANDS Dataset|WANDS]]: a +0.097 NDCG@10 lift that came with coverage rising from 74% to 89% fell to +0.032 once [[Jev]], set to grade only results without a human grade, filled 1,461 of 7,709 results for about eight cents. Jev, Luna and Sol appear there as judge choices alongside a self-hosted Qwen.
+
 ## User Behavior Insights
 
 Releval implements [[User Behavior Insights|UBI]], the open search-telemetry standard, capturing client-side events and server-side queries into ClickHouse. It links a user's query causally to everything they do until their next search — the join that makes click models and implicit judgment lists possible. APIs are exposed over both REST and gRPC, with gRPC recommended for high-volume ingestion, and 1.1.0 shipped a browser tracker.

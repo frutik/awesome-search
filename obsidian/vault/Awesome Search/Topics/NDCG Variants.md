@@ -102,12 +102,12 @@ Because [[Quepid]] lets you pick the variant, it is one of the few tools where y
 5. Choose the **normalization axis to match the question you're actually asking** — ranking quality (local) vs. overall performance (global) — or you'll optimize the wrong thing.
 
 ## Related Concepts
-
 - [[NDCG]] — the metric these are all variants of; see its "Variants" section for the formulas in context
 - [[Search Evaluation]] — the practice; judgment sampling drives the unjudged-doc bias above
 - [[Judgment Lists]] — the graded input; its coverage bounds every IDCG choice
 - [[UDCG]] — a further NDCG extension adding *negative* utility for distractor docs in agentic RAG
 - [[MRR]] · [[MAP]] · [[Precision and Recall]] — less flavor-ambiguous companion metrics
+- [[Unjudged Documents]] — the missing-value choice (grade 0 vs. condensed list vs. judged) measured end to end
 
 ## Related Topics
 
