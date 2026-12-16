@@ -1,6 +1,14 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 
+// Notes already open with their own "# Title"; a second <h1> from ArticleTitle
+// gets flagged by SEO tools, so only render it when the body has no top-level h1.
+const TitleUnlessBodyHasH1 = Component.ConditionalRender({
+  component: Component.ArticleTitle(),
+  condition: ({ tree }) =>
+    !((tree as any)?.children ?? []).some((n: any) => n.type === "element" && n.tagName === "h1"),
+})
+
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
@@ -21,7 +29,7 @@ export const defaultContentPageLayout: PageLayout = {
       component: Component.Breadcrumbs(),
       condition: (page) => page.fileData.slug !== "index",
     }),
-    Component.ArticleTitle(),
+    TitleUnlessBodyHasH1,
     Component.ContentMeta(),
     Component.TagList(),
   ],
@@ -49,7 +57,7 @@ export const defaultContentPageLayout: PageLayout = {
 
 // components for pages that display lists of pages  (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
-  beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle(), Component.ContentMeta()],
+  beforeBody: [Component.Breadcrumbs(), TitleUnlessBodyHasH1, Component.ContentMeta()],
   left: [
     Component.PageTitle(),
     Component.MobileOnly(Component.Spacer()),
