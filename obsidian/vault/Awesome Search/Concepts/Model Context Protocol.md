@@ -31,6 +31,8 @@ Search stacks are an awkward fit for direct LLM access. The engine speaks a quer
 - **[[OpenSearch Relevance Agent]]** — all three of its agents communicate with the engine exclusively over the OpenSearch MCP server (`opensearch-mcp-server-py`); multi-platform data source connectivity over MCP is on its roadmap.
 - **[[Elasticsearch Relevance Studio]]** — also exposes its capabilities over MCP.
 
+- **[[Quepid]]** — an MCP server (open pull request) plus six index tools that let an agent clone an endpoint, edit its schema, create and reindex a copy, and delete it afterwards; used for the index-changing tuning cycle in [[Letting an Agent Change the Search Index]].
+
 ## Related Concepts
 
 - [[Agentic Search]] — the pattern MCP is plumbing for
@@ -44,3 +46,5 @@ Search stacks are an awkward fit for direct LLM access. The engine speaks a quer
 ## Articles
 
 - [[Introducing OpenSearch Relevance Agent]] — MCP as the mandatory abstraction between agents and engine
+
+- [[Letting an Agent Change the Search Index]] — [[Andrew Kornilov]]; MCP index tools in Quepid as the step that let an agent go beyond query changes

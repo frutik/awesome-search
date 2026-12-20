@@ -76,6 +76,8 @@ Home goods search has distinct challenges compared to general e-commerce:
 
 - [[Your judgment list has holes in it]] — [[Russ Cam]]; even WANDS's dense labels leave holes in a tuned system's top ten (coverage 74% → 89%), and grading them shrank a +0.097 NDCG@10 lift to +0.032 ([[Unjudged Documents]])
 
+- [[Letting an Agent Change the Search Index]] — [[Andrew Kornilov]]; all 480 queries in [[Quepid]]: BM25 `k1`/`b` tuning stayed within noise, index-time [[Stemming|stemming]] gave +1.9% and an in-cluster [[Cross-Encoder|cross-encoder]] a further +4.0%, 0.662 → 0.754 nDCG@10 overall
+
 ## Source
 
 - Repo: https://github.com/wayfair/WANDS

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2026, week 51 (Dec 14–20)</title>
+<style>
+  body { font-family: Georgia, serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #1a1a1a; }
+  h1 { font-size: 1.4rem; margin-bottom: 0; }
+  .dateline { color: #555; margin-top: 0.25rem; }
+  article { margin: 2rem 0; }
+  h2 { font-size: 1.15rem; }
+  a { color: #0b5fa5; }
+  hr { border: none; border-top: 1px solid #ddd; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<h1>Awesome Search - 2026.51</h1>
+<p class="dateline">Dec 14 – Dec 20, 2026</p>
+
+<article>
+  <h2>An agent that can change the search index</h2>
+  <p>On <a href="https://frutik.github.io/awesome-search/Datasets/WANDS-Dataset">WANDS</a>, tuning <a href="https://frutik.github.io/awesome-search/Concepts/BM25">BM25</a>&#x27;s <code>k1</code> and <code>b</code> never moved nDCG@10 beyond noise across random query splits, but fixing how words are analyzed did. In <a href="https://frutik.github.io/awesome-search/Articles/Letting-an-Agent-Change-the-Search-Index">Letting an Agent Change the Search Index</a>, an agent working through new <a href="https://frutik.github.io/awesome-search/Concepts/Model-Context-Protocol">MCP</a> index tools in <a href="https://frutik.github.io/awesome-search/Tools/Quepid">Quepid</a> found the query stemmed but the fields not, added English-stemmed subfields for +1.9%, then a <a href="https://frutik.github.io/awesome-search/Concepts/Cross-Encoder">cross-encoder</a> running inside <a href="https://frutik.github.io/awesome-search/Tools/Elasticsearch">Elasticsearch</a> for a further +4.0%. Over 480 queries, with <a href="https://frutik.github.io/awesome-search/Tools/Jev">Jev</a> grading unlabelled results, the total went from 0.662 to 0.754. <a href="https://frutik.github.io/awesome-search/Concepts/Stemming">Stemming</a> covers the mismatch and what it costs brand-name queries. By <a href="https://frutik.github.io/awesome-search/People/Andrew-Kornilov">Andrew Kornilov</a>, on his own site; the Quepid tools are still open pull requests.</p>
+  <p><strong>Articles</strong>: <a href="https://frutik.github.io/awesome-search/Articles/Letting-an-Agent-Change-the-Search-Index">Letting an Agent Change the Search Index</a></p>
+  <p><strong>Concepts</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/Stemming">Stemming</a></p>
+  <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/People/Andrew-Kornilov">Andrew Kornilov</a>, <a href="https://frutik.github.io/awesome-search/Tools/Quepid">Quepid</a>, <a href="https://frutik.github.io/awesome-search/Datasets/WANDS-Dataset">WANDS Dataset</a>, <a href="https://frutik.github.io/awesome-search/Topics/Tuning-BM25-for-E-commerce-Search">Tuning BM25 for E-commerce Search</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Cross-Encoder">Cross-Encoder</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Model-Context-Protocol">Model Context Protocol</a>, <a href="https://frutik.github.io/awesome-search/Tools/Elasticsearch">Elasticsearch</a>, <a href="https://frutik.github.io/awesome-search/Tools/eland">eland</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Statistical-Significance-in-Search-Evaluation">Statistical Significance in Search Evaluation</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Unjudged-Documents">Unjudged Documents</a>, <a href="https://frutik.github.io/awesome-search/Tools/Jev">Jev</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Tokenization">Tokenization</a></p>
+</article>
+<hr>
+<article>
+  <h2>turbopuffer: index design, v3, pricing</h2>
+  <p>A search engine that keeps its index in object storage has to choose algorithms that tolerate slow round trips. In <a href="https://frutik.github.io/awesome-search/Tools/turbopuffer-Search-DB">turbopuffer Search DB</a>, an SPFresh-based index groups vectors around centroids, so candidate clusters load in large parallel reads. An <a href="https://frutik.github.io/awesome-search/Concepts/HNSW">HNSW</a> graph walk, by contrast, needs a chain of dependent reads. The note also covers <a href="https://frutik.github.io/awesome-search/Concepts/BM25">BM25</a> with native <a href="https://frutik.github.io/awesome-search/Concepts/Reciprocal-Rank-Fusion">Reciprocal Rank Fusion</a>, copy-on-write namespace branching, pricing by logical bytes, and the columnar v3 engine announced in November. v3 sped up hot grouped counts 50× but vector search only 1.15×. Warm and cold p50 latencies on 1M documents are 14 ms and 874 ms. All figures are vendor-reported, from turbopuffer&#x27;s documentation as collected in a December 2026 technical overview.</p>
+  <p><strong>Corrections</strong></p>
+  <ul><li><a href="https://frutik.github.io/awesome-search/Tools/turbopuffer-Search-DB">turbopuffer Search DB</a> described full-text search as secondary to vector search. It now treats BM25, hybrid fusion and reranking as first-class, and it gives the vendor&#x27;s warm, cold and write latencies where it previously noted that its only source published none.</li></ul>
+  <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/Tools/turbopuffer-Search-DB">turbopuffer Search DB</a>, <a href="https://frutik.github.io/awesome-search/Companies/turbopuffer">turbopuffer</a></p>
+</article>
+<hr>
+<article>
+  <h2>Querqy for OpenSearch 2.0</h2>
+  <p>Rule-based query rewriting on <a href="https://frutik.github.io/awesome-search/Tools/OpenSearch">OpenSearch</a> can now touch more than the lexical query. <a href="https://frutik.github.io/awesome-search/Articles/Querqy-for-OpenSearch-plugin-version-2.0">Querqy for OpenSearch plugin version 2.0</a> runs <a href="https://frutik.github.io/awesome-search/Tools/Querqy">Querqy</a> as a search-pipeline processor. That brings response decorations such as redirect URLs and teaser IDs, previously only in Querqy for <a href="https://frutik.github.io/awesome-search/Tools/Solr">Solr</a>, and reports which rules fired. Rule filters can now also apply to the vector leg of a <a href="https://frutik.github.io/awesome-search/Concepts/Hybrid-Search">hybrid query</a>. A separate core plugin without the management API installs on <a href="https://frutik.github.io/awesome-search/Companies/Amazon-Web-Services">Amazon OpenSearch Service</a>, with rewriters written by a command-line tool. Upgrading from 1.x means re-saving every rewriter, because configurations moved to a new index and are not migrated. Announced by <a href="https://frutik.github.io/awesome-search/Companies/OpenSource-Connections">OpenSource Connections</a> on the site of <a href="https://frutik.github.io/awesome-search/Tools/Searchnik">Searchnik</a>, its Querqy rules editor.</p>
+  <p><strong>Articles</strong>: <a href="https://frutik.github.io/awesome-search/Articles/Querqy-for-OpenSearch-plugin-version-2.0">Querqy for OpenSearch plugin version 2.0</a></p>
+  <p><strong>Tools</strong>: <a href="https://frutik.github.io/awesome-search/Tools/Searchnik">Searchnik</a></p>
+  <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/Tools/Querqy">Querqy</a>, <a href="https://frutik.github.io/awesome-search/Companies/OpenSource-Connections">OpenSource Connections</a>, <a href="https://frutik.github.io/awesome-search/Tools/OpenSearch">OpenSearch</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Hybrid-Search">Hybrid Search</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Query-Rewriting">Query Rewriting</a></p>
+</article>
+<hr>
+<article>
+  <h2>Holes in a judgment list</h2>
+  <p>A search change can look better simply because more of its top results happen to be labelled. <a href="https://frutik.github.io/awesome-search/Articles/Your-judgment-list-has-holes-in-it">Your judgment list has holes in it</a> measures this on <a href="https://frutik.github.io/awesome-search/Datasets/WANDS-Dataset">WANDS</a> over 346 held-out queries: a tuned query beat <a href="https://frutik.github.io/awesome-search/Concepts/BM25">BM25</a> by about 0.10 NDCG@10 while top-ten label coverage rose from 74% to 89%, and the lift fell to 0.032 once <a href="https://frutik.github.io/awesome-search/Tools/Jev">Jev</a> graded only the unlabelled results. Replacing the human labels with the same judge flipped the winner on dozens of queries. <a href="https://frutik.github.io/awesome-search/Concepts/Unjudged-Documents">Unjudged Documents</a> now covers the three ways to score the holes: as irrelevant, dropped, or graded. By <a href="https://frutik.github.io/awesome-search/People/Russ-Cam">Russ Cam</a>, founder of <a href="https://frutik.github.io/awesome-search/Tools/Releval">Releval</a>, on Releval&#x27;s own blog.</p>
+  <p><strong>Articles</strong>: <a href="https://frutik.github.io/awesome-search/Articles/Your-judgment-list-has-holes-in-it">Your judgment list has holes in it</a></p>
+  <p><strong>Concepts</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/Unjudged-Documents">Unjudged Documents</a></p>
+  <p><strong>People</strong>: <a href="https://frutik.github.io/awesome-search/People/Russ-Cam">Russ Cam</a></p>
+  <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/Tools/Releval">Releval</a>, <a href="https://frutik.github.io/awesome-search/Tools/Jev">Jev</a>, <a href="https://frutik.github.io/awesome-search/Datasets/WANDS-Dataset">WANDS Dataset</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Judgment-Lists">Judgment Lists</a>, <a href="https://frutik.github.io/awesome-search/Concepts/LLM-as-Judge">LLM as Judge</a>, <a href="https://frutik.github.io/awesome-search/Topics/NDCG-Variants">NDCG Variants</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Pooling">Pooling</a></p>
+</article>
+<hr>
+<article>
+  <h2>Training a calibrated decision model from an LLM</h2>
+  <p>An LLM can become a decision model — one that returns a probability for every allowed answer in a single pass, with nothing to parse — without adding parameters: label each option with a single-token code and softmax the logits at those codes. <a href="https://frutik.github.io/awesome-search/Articles/How-Decision-Models-Are-Trained">How Decision Models Are Trained</a> walks through the rest of the recipe: soft cross-entropy against gold or teacher-averaged labels, <a href="https://frutik.github.io/awesome-search/Concepts/LoRA">LoRA</a> adapters on a frozen backbone, and one fitted temperature for calibration. <a href="https://frutik.github.io/awesome-search/Concepts/Temperature-Scaling">Temperature Scaling</a> carries the article&#x27;s simulation, where the fitted temperature cut <a href="https://frutik.github.io/awesome-search/Concepts/Expected-Calibration-Error">Expected Calibration Error</a> from 0.172 to 0.008 on 20,000 synthetic questions with accuracy unchanged. By <a href="https://frutik.github.io/awesome-search/People/Ritvik-Rastogi">Ritvik Rastogi</a>; the same model shape is what <a href="https://frutik.github.io/awesome-search/Concepts/System-One-Model">System One Model</a> describes.</p>
+  <p><strong>Articles</strong>: <a href="https://frutik.github.io/awesome-search/Articles/How-Decision-Models-Are-Trained">How Decision Models Are Trained</a></p>
+  <p><strong>Concepts</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/Temperature-Scaling">Temperature Scaling</a></p>
+  <p><strong>People</strong>: <a href="https://frutik.github.io/awesome-search/People/Ritvik-Rastogi">Ritvik Rastogi</a></p>
+  <p><strong>Updated</strong>: <a href="https://frutik.github.io/awesome-search/Concepts/System-One-Model">System One Model</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Expected-Calibration-Error">Expected Calibration Error</a>, <a href="https://frutik.github.io/awesome-search/Concepts/LoRA">LoRA</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Reinforcement-Learning-for-Calibrated-Decisions">Reinforcement Learning for Calibrated Decisions</a>, <a href="https://frutik.github.io/awesome-search/Concepts/Knowledge-Distillation">Knowledge Distillation</a></p>
+</article>
+
+<hr>
+<p>Best,<br>Andrew</p>
+
+</body>
+</html>

@@ -9,6 +9,7 @@ tags:
   - search-practitioner
 blog: https://frutik.medium.com/
 created: 2026-06-28
+website: https://frutik.nl/
 ---
 
 # Andrew Kornilov
@@ -24,7 +25,11 @@ Search practitioner and writer focused on e-commerce search, retrieval, and rele
 
 - Arguing, in reply to [[Andreas Wagner]]'s critique of [[NDCG]] ([[Why nDCG Misleads eCommerce Search]]), that teams adopt nDCG not because of papers but because no clear, implementable alternative exists
 
+- Building an [[Model Context Protocol|MCP]] server for [[Quepid]] and six index tools that let an agent copy, rebuild and delete Elasticsearch/OpenSearch indices (open pull requests [o19s/quepid#1953](https://github.com/o19s/quepid/pull/1953) and [frutik/quepid#27](https://github.com/frutik/quepid/pull/27)), and using them for agent-driven relevance tuning on [[WANDS Dataset|WANDS]] ([[Letting an Agent Change the Search Index]])
+
 ## Articles
+- [[Letting an Agent Change the Search Index]] — second cycle of agent-driven tuning on [[WANDS Dataset|WANDS]] through new [[Quepid]] MCP index tools: BM25 `k1`/`b` came out as noise, index-time [[Stemming|stemming]] and an in-[[Elasticsearch]] [[Cross-Encoder|cross-encoder]] took nDCG@10 from 0.662 to 0.754
+
 - [[Local Differential Privacy for Search]] — where local [[Differential Privacy]] fits in search: weak for live hybrid retrieval, promising for analytics and aggregate LTR features
 
 - [[How Conversational AI Changes E-commerce Search (Series)]] — two-part series: why conversational shoppers need [[Usage Intent]] in the catalog, and an experiment extracting it from [[Amazon Reviews 2023|Amazon reviews]] with a local language model
@@ -54,6 +59,8 @@ Search practitioner and writer focused on e-commerce search, retrieval, and rele
 
 ## Tools Built
 - [[django-dice]] — LLM preference inference for Django, following [[DICE]]
+
+- [[Quepid]] MCP server and index tools — lets an agent tune search through Quepid, including index changes on a copy
 
 ## Tools Used
 - [[Quepid]] · [[Qdrant Vector DB]] · [[Elasticsearch]]

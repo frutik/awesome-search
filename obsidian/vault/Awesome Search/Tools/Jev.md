@@ -293,3 +293,5 @@ The common thread is the one [[JEV vs LLM - Your Software Doesn't Want a Convers
 - [[Jevjitsu - How We Tried Generalized Classifiers on Everything]] — [[Qdrant]]; reranking shapes, MMR diversity, category filter/boost, topic-boundary chunking
 
 - [[rerank-3 and rerank-3-lite - the next generation of Voyage rerankers]] — [[Voyage rerank-3]] ahead of untuned Jev in code, law and finance (vendor-run, partial)
+
+- [[Letting an Agent Change the Search Index]] — [[Andrew Kornilov]]; Jev in [[Quepid]] as the judge for unlabelled [[WANDS Dataset|WANDS]] results during agent-driven tuning

@@ -111,6 +111,8 @@ identical from the outside. See [[What AI Engineers Should Know about Search]] a
 - [[Text Chunking]] — the document-level analogue: splitting into passages, not terms
 - [[Autocomplete]] — edge-ngram tokenization is the enabling trick
 
+- [[Stemming]] — one token filter in the chain; a query/index stemming mismatch is a concrete break of the consistency invariant
+
 ## Related Topics
 
 - [[Multilingual Search]] — script and compounding make tokenization the hardest layer

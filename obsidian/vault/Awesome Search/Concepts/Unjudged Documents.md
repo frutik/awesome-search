@@ -63,6 +63,8 @@ Report **judged coverage** (share of top-K results with a grade) next to every m
 - [[Flavors of NDCG]] — unjudged-as-grade-0 biasing NDCG against new systems
 - [[What Is a Judgment List]] — judging only the current system's results as a common mistake
 
+- [[Letting an Agent Change the Search Index]] — [[Andrew Kornilov]]; WANDS tuning with [[Jev]] grading every unlabelled top-10 result and WANDS labels always outranking it; the winning reranker's top 10 rested only 8.7% on judge-only grades, against 17% for the original query
+
 ## People
 
 - [[Russ Cam]]

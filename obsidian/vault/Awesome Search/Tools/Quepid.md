@@ -82,6 +82,7 @@ Because Quepid drives any search engine over **HTTP**, it isn't tied to Elastics
 ## Community Tooling
 
 - **[quepid-api-unofficial](https://github.com/frutik/quepid-api-unofficial)** ([[Andrew Kornilov]]) — an unofficial, **stateless** HTTP/REST API wrapper over a self-hosted Quepid (compatible with Quepid 7.18.1). Quepid's official API has no endpoint to add queries/cases programmatically one at a time; this wrapper closes that gap. It exposes Swagger/OpenAPI docs at `/api/docs`, reuses Quepid's own API tokens, talks to Quepid's MySQL backend, and ships Docker Compose + Kubernetes/Helm deployment (published as the `frutik777/quepid-api-unofficial` Docker Hub image). It's the machinery behind the case-file automation in [[Oops, I Did It Again]] and the [[Vector Search Evaluation]] / image-search series.
+- **MCP server and index tools** ([[Andrew Kornilov]], open pull requests as of December 2026: [o19s/quepid#1953](https://github.com/o19s/quepid/pull/1953), [frutik/quepid#27](https://github.com/frutik/quepid/pull/27)) — a [[Model Context Protocol|MCP]] server for Quepid, plus six index tools for [[Elasticsearch]] and [[OpenSearch]] (`clone_search_endpoint`, `get_index_schema`, `create_index`, `reindex`, `reindex_status`, `delete_index`). Before them, an agent tuning search through Quepid could change only the query; with them it can test changes that live in the index — analyzers, similarity, new subfields — on a copy, never the live index. Used to take [[WANDS Dataset|WANDS]] from 0.662 to 0.754 nDCG@10 in [[Letting an Agent Change the Search Index]].
 
 ## Related Articles
 - [[Implementing NDCG Scorer in Quepid]]
@@ -99,6 +100,8 @@ Because Quepid drives any search engine over **HTTP**, it isn't tied to Elastics
 - [[Calibrate Before You Trust]] — [[Andrew Kornilov]]; the case for the judge calibration tool
 
 - [[LLM as Judges - A Vocabulary]] — [[Andrew Kornilov]]; the vocabulary for saying how far an AI judge can be trusted, written from AI-as-judge work in Quepid
+
+- [[Letting an Agent Change the Search Index]] — [[Andrew Kornilov]]; an agent tuning WANDS through Quepid's MCP index tools, with [[Jev]] filling unlabelled results
 
 ## People
 - [[Doug Turnbull]] — co-creator

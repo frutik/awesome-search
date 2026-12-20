@@ -135,6 +135,8 @@ each document. Both levers reduce work without touching the model.
   cross-encoder as the strongest few-shot model in that comparison (0.528 avg nDCG@10)
 - [[Hev meets Jev]] — a MiniLM-L6 cross-encoder as the local baseline (0.447 mean nDCG@10), and the logit-vs-probability argument
 
+- [[Letting an Agent Change the Search Index]] — [[Andrew Kornilov]]; `ms-marco-MiniLM-L-6-v2` deployed inside [[Elasticsearch]] via [[eland]] and a `text_similarity_reranker` retriever over the top 50: +4.0% nDCG@10 on [[WANDS Dataset|WANDS]], at about 35 ms per title on CPU
+
 ## Case Studies
 
 - [[Vespa - Ranking Without Labels on CORD-19]] — cross-encoder as the final stage over a 30-document shortlist

@@ -100,3 +100,5 @@ The same logic governs [[A-B Testing for Search|A/B tests]], with additional haz
 ## Articles
 
 - [[Do LLM Judges Actually Agree With Us]] — [[Andrew Kornilov]]; false positives at high tau, and the run-to-run variation check
+
+- [[Letting an Agent Change the Search Index]] — [[Andrew Kornilov]]; a change counts only if it wins on both halves of every random query split, and one apparent BM25 win on a single fixed split turned out to be three lucky queries

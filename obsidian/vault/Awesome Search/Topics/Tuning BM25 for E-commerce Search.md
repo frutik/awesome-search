@@ -283,6 +283,8 @@ BM25 parameters modify the behaviour of an already reasonably good lexical scori
 
 ---
 
+A December 2026 experiment on [[WANDS Dataset|WANDS]] ([[Letting an Agent Change the Search Index]], [[Andrew Kornilov]]) points the same way. An agent working through [[Quepid]] tried global `k1` 0.8 and 1.6, global `b` 0.4 and 1.0, and per-field `b` on title and description against the Elasticsearch defaults. On a 100-query pilot, title `b` 0.4 looked like a 3.1% win on the tuning half but lost 1.1% on the held-out half — its three biggest gains had landed in the tuning half by chance. Re-scored on all 480 queries, no setting moved nDCG@10 beyond noise (the best, +0.4%, had an interval spanning zero). In the same study, fixing an analyzer mismatch with index-time [[Stemming|stemming]] gave +1.9%, and a [[Cross-Encoder|cross-encoder]] reranker a further +4.0%: the bigger levers were elsewhere.
+
 ## The juice may not be worth the squeeze
 
 This is perhaps the best way to summarize it.
@@ -548,6 +550,11 @@ And ask the data.
 - [[BM25]] — the algorithm and parameters being tuned
 - [[Bayesian Optimization]] — practical alternative to grid search once a direction looks promising
 - [[NDCG]] · [[MRR]] — offline metrics for comparing configurations
+
+- [[Stemming]] — the analyzer fix that beat `k1`/`b` tuning on WANDS
+
+#### Articles
+- [[Letting an Agent Change the Search Index]] — [[Andrew Kornilov]]; BM25 tuning on WANDS measured as noise across random splits
 
 ## Related Topics
 - [[E-commerce Search]] — the broader practice guide this specializes

@@ -91,6 +91,8 @@ Key capabilities:
 
 - [[What is Elasticsearch and Why You Should Use It]] — [[Leo Schuster]] / [[Bonsai]]; introductory explainer (architecture, Lucene, shards, when to use)
 
+- [[Letting an Agent Change the Search Index]] — [[Andrew Kornilov]]; index-time `english` subfields fixing a query/index [[Stemming|stemming]] mismatch, and an in-cluster [[Cross-Encoder|cross-encoder]] via a `rerank` inference endpoint and the `text_similarity_reranker` retriever (a paid feature; rescore cannot be combined with a retriever)
+
 ## People
 - [[Thomas Veasey]] — Principal Engineer; BBQ/OSQ quantization benchmarks
 - [[Alexander Marquardt]] — Elastic Services Engineering

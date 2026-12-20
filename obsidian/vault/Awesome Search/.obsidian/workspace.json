@@ -190,6 +190,8 @@
   },
   "active": "338c94fc857e4fb1",
   "lastOpenFiles": [
+    "Concepts/Stemming.md",
+    "Articles/Letting an Agent Change the Search Index.md",
     "Tools/Searchnik.md",
     "Articles/Querqy for OpenSearch plugin version 2.0.md",
     "People/Russ Cam.md",
@@ -214,8 +216,6 @@
     "History/2026.50.md",
     "People/Nicola Tonellotto.md",
     "People/Sean MacAvaney.md",
-    "Tools/FlashRetrieve.md",
-    "Articles/FlashRetrieve - Searching 100M+ Documents in 56 Microseconds.md",
     "Без назви"
   ]
 }
