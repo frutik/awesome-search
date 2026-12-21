@@ -59,6 +59,47 @@ Things that do not clear it, however good they may be: products with nothing
 published about how their retrieval works, directories and link aggregators,
 and anything whose case rests entirely on its own copy.
 
+### Acceptance criteria
+
+Each test is a yes/no answer from sources fetched during evaluation. A subject
+is accepted only if every test for its type passes. These apply to new
+proposals; existing notes are not re-judged against them.
+
+**Every subject**
+
+1. **On topic.** It is about search, information retrieval, ranking,
+   recommendation or search evaluation, not general ML or LLM tooling.
+2. **Checkable.** At least one primary source states something technical
+   about it: a paper, documentation, an engineering post, a recorded talk, or
+   code that runs. The subject's own landing page, pitch or README summary does
+   not count.
+3. **Connected.** It has a real relationship (implements, compares to,
+   measures, critiques) with at least one existing note. A shared tag is not a
+   relationship.
+4. **New.** No existing note covers it under the same name or an alias.
+
+**By note type**
+
+| Type | Accepted when |
+|---|---|
+| Article / Video | It teaches something specific (a method, a measured result, a design, a lesson from a deployment), not an announcement, listicle or pitch. Sales content is fine if the technical content is the majority. A self-run experiment states its data and baseline; its numbers are recorded as the author's own. |
+| Concept | A named technique, metric or idea that an accepted source uses and explains. |
+| Tool | Public code or public documentation that describes how its retrieval, ranking or evaluation works. |
+| Company | It has published technical work about search (engineering posts, papers, talks, open source), and a source in the graph is that work. |
+| Consultancy | Accepted only by inference from the materials it publishes publicly. What the firm has published must itself clear the Article bar. Its own description of its services, clients, team or the founders' past roles is not evidence and is not repeated in the note. |
+| Person | They authored or presented an accepted source, or appear on a verifiable primary record (a paper, a patent). Self-reported biography is not used. |
+| Dataset | Publicly available, with its labels or judgments documented. |
+| Case Study | A named organization's real deployment, with results the organization published itself. |
+| Conference | Recurring, about search or with a search track, and the venue of at least one accepted source. |
+
+**Declined regardless of merit**
+
+- Directories, link aggregators and other awesome-lists.
+- Products with nothing published about how their retrieval works.
+- A subject whose only evidence is material created for the nomination: a
+  repository, page or demo published shortly before the nomination and not
+  used or cited anywhere else.
+
 ## Disclose affiliation
 
 If you built it, work there, or are being paid to place it — **say so in the
