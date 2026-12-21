@@ -229,6 +229,8 @@ GET /products/_search
 
 - [[Querqy for OpenSearch plugin version 2.0]] — rule-based query rewriting used to reach only the lexical leg; as an [[OpenSearch]] search-pipeline processor, [[Querqy]]'s query-dependent filters now apply to the vector leg too
 
+- [[Late interaction vs hybrid search - does ColBERT replace BM25 and embeddings]] — [[Monadhika Sharma]]; one [[ColBERT]] model ties BM25 + embeddings with RRF on [[WANDS Dataset|WANDS]], but a tuned blend still wins and all three signals together score best
+
 ## Case Studies
 
 - [[Vespa - Ranking Without Labels on CORD-19]] — hybrid fusion as stage 3 of 4

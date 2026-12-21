@@ -72,6 +72,8 @@ Based on query frequency:
 
 When building [[Judgment Lists]], stratified sampling by query type ensures evaluation covers all types proportionally rather than being dominated by head queries.
 
+Slicing an offline comparison by query type can reverse what the average says. In [[Late interaction vs hybrid search - does ColBERT replace BM25 and embeddings]], [[ColBERT]] beat a hybrid on numbers-and-sizes queries (72.1 vs 71.0 nDCG@10) but lost by 2.4 on attribute queries, which were about 30% of the set.
+
 ## Related Concepts
 
 - [[Query Classification]] — assigning queries to these types in production

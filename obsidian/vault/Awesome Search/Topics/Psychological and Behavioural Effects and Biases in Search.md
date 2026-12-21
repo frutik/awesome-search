@@ -56,6 +56,7 @@ These come from marketing and behavioural economics. They change *what a user de
 - **Anchoring on autocomplete.** [[Daniel Tunkelang]] notes that users anchor strongly on autocomplete, often picking a suggestion rather than finishing their own query, so suggestions effectively co-author the search. That is a lever for steering users to productive queries and a responsibility when suggestions are misleading or biased. See [[Query Understanding - Autocomplete and User Experience]] and [[Autocomplete]].
 - **Social proof.** Items with more ratings and reviews get clicked more regardless of how well they match the query ([[Position Bias]]). Friends' purchases also appear as a personalization signal ([[Personalization]]).
 - **Satisficing and "Google gullibility".** Users who stop at the first answer that looks good enough can trust an incomplete or wrong extracted snippet and leave misinformed, which turns good abandonment bad. See [[Good Abandonment on Search Results Pages]].
+- **Habit and defaults.** Once a way of finding information works, it becomes near-instinctive. In a nine-person [[Nielsen Norman Group]] study, many participants never considered anything but Google, one because the browser defaulted to it, and several always skipped sponsored results for the first organic one. Generative AI tools were added alongside that habit rather than replacing it. See [[How AI Is Changing Search Behaviors]].
 
 ## 2. Biases in how results are examined
 
@@ -106,6 +107,7 @@ Most ranking objectives and offline metrics treat each result's value as its own
 - [[Roman Grebennikov - Personalizing Search Results in Real-Time]]
 - [[sQuIrRel - Large-Scale Evaluation of E-commerce Query Classification Models]]
 - [[Do LLM Judges Actually Agree With Us]]
+- [[How AI Is Changing Search Behaviors]]
 
 ## People
 

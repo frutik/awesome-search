@@ -122,3 +122,5 @@ RRF is the default fusion method in [[Hybrid Search]] pipelines combining:
 - [[RRF is Not Enough]] — [[Doug Turnbull]] on what rank-only fusion discards
 - [[How to Tune Hybrid Search in Qdrant]] — [[Dylan Couzon]]; measures RRF's `k` and weight parameters against labeled data, and compares RRF to [[Distribution-Based Score Fusion|DBSF]]
 - [[Hybrid Queries - Qdrant]] — Qdrant's RRF `k`/weight parameterization and DBSF documented together
+
+- [[Late interaction vs hybrid search - does ColBERT replace BM25 and embeddings]] — [[Monadhika Sharma]]; on WANDS, BM25 + bge with RRF (73.6 nDCG@10) is beaten by a cross-validated weighted blend (74.1) and a learned ranker (74.8)

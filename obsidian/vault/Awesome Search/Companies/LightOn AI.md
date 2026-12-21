@@ -22,6 +22,8 @@ French AI company specializing in large language models and retrieval systems. K
 
 - [[ColBERT-Zero - To Pre-train Or Not To Pre-train ColBERT Models]]
 
+- [[Late interaction vs hybrid search - does ColBERT replace BM25 and embeddings]] — [[Monadhika Sharma]]; GTE-ModernColBERT-v1 via PyLate, off the shelf, benchmarked against BM25 + embedding hybrids on WANDS
+
 ## People
 
 - [[Antoine Chaffin]]

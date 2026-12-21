@@ -25,3 +25,4 @@ Google's research arms — **Google Research** and **Google DeepMind** — publi
 
 ## Related Articles
 - [[Muvera - Making Multi-Vector Retrieval as Fast as Single-Vector Search (HN Discussion)]]
+- [[How AI Is Changing Search Behaviors]] — NN/g study of how people use Google search, [[AI Overviews]] and Gemini alongside AI chat

@@ -37,6 +37,7 @@ Good abandonment goes bad when extracted snippets lack context or are wrong: use
 - [[Click Signals]] — zero-click sessions are ambiguous signal
 - [[Session-Based Evaluation]] — intent/session framing captures good abandonment
 - [[Zero Results]] — distinct failure: no answer at all
+- [[AI Overviews]] — generative successor to featured snippets; NN/g expects even more no-click sessions (see [[How AI Is Changing Search Behaviors]])
 
 ## Publisher
 

@@ -73,3 +73,4 @@ Standard single-query metrics ([[NDCG]], [[MRR]]) don't capture multi-turn quali
 - [[Search Intent]] — intent can evolve across turns
 
 - [[Usage Intent]] — in e-commerce, conversation shifts queries toward goals and situations the catalog does not record; see [[How Conversational AI Changes E-commerce Search (Series)]]
+- [[AI Overviews]] — the one-shot generated answer on the results page; in [[How AI Is Changing Search Behaviors]] users found chat more useful than overviews for synthesis, but used both alongside traditional search

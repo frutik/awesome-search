@@ -184,3 +184,4 @@ As search becomes conversational, it overlaps with recommendations:
 - [[Agentic Memory]] — durable per-user state an agent reads and writes; the long-term/session/working/history split behind multi-turn context
 - [[Hajer Bouafif - Personalize Search Results with OpenSearch Agentic Memory]] — 🎥 Berlin Buzzwords 2026 talk: memory as the agent's "source of intelligence" alongside grounding
 - [[Agentic Memory for Search Personalization]] — session and long-term memory applied to personalizing retrieval
+- [[How AI Is Changing Search Behaviors]] — [[Nielsen Norman Group]] usability study: users add AI chat alongside Google rather than switching, and adoption is slower than enthusiasts expect

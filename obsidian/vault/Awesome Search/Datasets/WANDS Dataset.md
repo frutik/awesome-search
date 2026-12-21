@@ -78,6 +78,8 @@ Home goods search has distinct challenges compared to general e-commerce:
 
 - [[Letting an Agent Change the Search Index]] — [[Andrew Kornilov]]; all 480 queries in [[Quepid]]: BM25 `k1`/`b` tuning stayed within noise, index-time [[Stemming|stemming]] gave +1.9% and an in-cluster [[Cross-Encoder|cross-encoder]] a further +4.0%, 0.662 → 0.754 nDCG@10 overall
 
+- [[Late interaction vs hybrid search - does ColBERT replace BM25 and embeddings]] — [[Monadhika Sharma]]; all 480 queries: BM25 68.9, bge 71.2, [[ColBERT]] 73.5, RRF hybrid 73.6, BM25 + bge + ColBERT blend 74.9 nDCG@10; ColBERT weakest on attribute queries
+
 ## Source
 
 - Repo: https://github.com/wayfair/WANDS

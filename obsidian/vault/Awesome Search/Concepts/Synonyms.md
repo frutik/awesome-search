@@ -48,6 +48,8 @@ Synonyms can be applied at:
 - LLM-generated synonym sets
 - Query log clustering
 
+A patented example from e-commerce: US10339165B2 (Walmart Apollo, filed 2015, granted 2019; inventors [[Monadhika Sharma]], Andrei Lopatenko and Seshadri Sridharan) covers generating synonyms of a search query.
+
 ## Relationship to Dense Search
 
 [[Dense Vector Retrieval]] handles some synonym problems implicitly — semantically similar terms map to nearby vectors. However, rare domain terms and abbreviations still benefit from explicit synonym lists.

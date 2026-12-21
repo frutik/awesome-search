@@ -84,6 +84,8 @@ Since late interaction stores many vectors per document, storage is a concern:
 - [[MUVERA - Multi-Vector Retrieval via Fixed Dimensional Encodings]] — reducing MaxSim (Chamfer) search to single-vector MIPS
 - [[Scaling Late Interaction Retrieval in OpenSearch with MUVERA]] — retrieve-then-rerank benchmarks on text and visual pages
 
+- [[Late interaction vs hybrid search - does ColBERT replace BM25 and embeddings]] — [[Monadhika Sharma]]; e-commerce benchmark where late interaction replaces the second retriever of a hybrid but not the hybrid design; about 18× the single-vector index uncompressed
+
 ## Related Topics
 
 - [[Interaction Paradigms]] — the no/late/early interaction spectrum this concept sits on

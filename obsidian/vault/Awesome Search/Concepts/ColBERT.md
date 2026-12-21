@@ -112,6 +112,8 @@ signal available when the distribution shifts. See [[Zero-Shot Retrieval]].
 - [[What is ColBERT and Late Interaction and Why They Matter in Search]] — [[Han Xiao]]
 - [[Three mistakes when introducing embeddings and vector search]] — [[Jo Kristian Bergum]]; recommends multi-vector models for out-of-domain robustness
 
+- [[Late interaction vs hybrid search - does ColBERT replace BM25 and embeddings]] — [[Monadhika Sharma]]; on [[WANDS Dataset|WANDS]], GTE-ModernColBERT alone (73.5 nDCG@10) ties a BM25 + bge RRF hybrid (73.6), gains nothing from added BM25, and trails a tuned hybrid on attribute queries
+
 ## People
 
 - [[Omar Khattab]] (creator)

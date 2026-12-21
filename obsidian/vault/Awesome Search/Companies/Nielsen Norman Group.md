@@ -20,6 +20,7 @@ Where [[Baymard Institute]] concentrates on e-commerce, NN/g's search research i
 - **No-results SERPs** — guidelines for recovering a failed query (see [[Zero Results]])
 - **Search-log analysis** — using query logs as a UX research method ([[Search Observability]])
 - **Good abandonment** — not every query that ends without a click is a failure
+- **AI and search habits** — in a nine-person 2025 study, people added AI chat alongside Google rather than replacing it, and met generative AI first through [[AI Overviews]]
 
 ## Articles
 
@@ -27,6 +28,7 @@ Where [[Baymard Institute]] concentrates on e-commerce, NN/g's search research i
 - [[Scoped Search - Dangerous but Sometimes Useful]] — sticky-scope failure mode
 - [[Good Abandonment on Search Results Pages]] — no-click ≠ failure
 - [[Search-Log Analysis - The Most Overlooked Opportunity in UX Research]] — query logs as UX research
+- [[How AI Is Changing Search Behaviors]] — 2025 study: genAI added alongside Google, not replacing it; [[AI Overviews]] as first contact
 
 ## Related
 
